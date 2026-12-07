@@ -1,0 +1,1182 @@
+{
+  "3": {
+    "courses": {
+      "P25MACS301": {
+        "name": "Probability and Statistics",
+        "code": "P25MACS301",
+        "course_outcomes": {
+          "CO1": "Apply descriptive statistical measures and curve-fitting techniques to analyze engineering data.",
+          "CO2": "Analyze random phenomena using probability distributions, joint probability, and Markov chain models in computational applications.",
+          "CO3": "Apply sampling theory, hypothesis testing, correlation, regression, time-series analysis, and R programming to perform statistical inference on engineering data."
+        },
+        "units": {
+          "1": {
+            "main_topic": {
+              "Introduction to Statistics": {
+                "Introduction to Statistics": [
+                  "Introduction, frequency distributions",
+                  "Measure of central tendency-mean",
+                  "Median and mode - for grouped and ungrouped data",
+                  "Illustrative examples",
+                  "Measure of dispersion-quartile and mean deviation - for grouped and ungrouped data",
+                  "Moments, method of moments",
+                  "Fitting of the curves 𝑦=𝑎𝑥+𝑏",
+                  "𝑦=𝑎𝑥2+𝑏𝑥+𝑐",
+                  "𝑦= by using the method of least squares"
+                ]
+              }
+            }
+          },
+          "2": {
+            "main_topic": {
+              "Probability distribution": {
+                "Probability distribution": [
+                  "Introduction to probability",
+                  "Random Variables",
+                  "Distribution function",
+                  "Probability mass function and Probability density function",
+                  "Discrete Probability distributions – Introduction and Motivation",
+                  "Binomial and Poisson’s distribution",
+                  "Continuous Probability distribution - Exponential and Normal Distribution"
+                ]
+              }
+            }
+          },
+          "3": {
+            "main_topic": {
+              "Joint Probability distributions": {
+                "Joint Probability distributions": [
+                  "Joint probability distribution - for two discrete random variables",
+                  "Expectation",
+                  "Covariance and correlation"
+                ]
+              },
+              "Markov Chain": {
+                "Markov Chain": [
+                  "Introduction to Stochastic Process",
+                  "Probability vector",
+                  "Stochastic matrix, regular stochastic matrices",
+                  "Markov chain, higher transition probabilities",
+                  "Stationary distribution of Regular Markov chains and absorbing states"
+                ]
+              }
+            }
+          },
+          "4": {
+            "main_topic": {
+              "Sampling theory": {
+                "Sampling theory": [
+                  "Sampling Theory-Introduction",
+                  "Random sampling",
+                  "Sampling from finite and infinite populations",
+                  "Sampling distributions",
+                  "Statistical hypotheses",
+                  "Null Hypotheses",
+                  "Tests of hypotheses and significance",
+                  "Type-I and Type-II errors",
+                  "Level of significance",
+                  "One tailed and two tailed tests",
+                  "Tests of significance for large and small samples",
+                  "Students 't' test and Chi-square test"
+                ]
+              }
+            }
+          },
+          "5": {
+            "main_topic": {
+              "Statistical Inference": {
+                "Statistical Inference": [
+                  "Basics of Time series analysis-semi average and moving average methods",
+                  "Correlation and regression",
+                  "Karl Pearson's coefficient",
+                  "Lines of regression",
+                  "Multiple regression",
+                  "Non-linear correlation",
+                  "Introduction to R",
+                  "Functions",
+                  "Control flow and Loops",
+                  "Working with vectors and matrices",
+                  "Reading of data",
+                  "Writing data",
+                  "Working with data",
+                  "Manipulating data",
+                  "Simulation"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "P25CI302": {
+        "name": "Data Structures",
+        "code": "P25CI302",
+        "course_outcomes": {
+          "CO1": "Understand the fundamental concepts of data structures for organizing and managing data efficiently.",
+          "CO2": "Apply linear and non-linear data structures to solve computational problems and real-time applications.",
+          "CO3": "Analyze and select appropriate non-linear data structures for designing efficient solutions to computational problems."
+        },
+        "units": {
+          "1": {
+            "main_topic": {
+              "Introduction": {
+                "Introduction": [
+                  "Basic Terminology-Elementary Data Structure Organization",
+                  "Classification of Data Structures"
+                ]
+              },
+              "Pointers": {
+                "Pointers": [
+                  "Introduction",
+                  "Pointers and arrays",
+                  "Arrays of Pointers"
+                ]
+              },
+              "Structures": {
+                "Structures": [
+                  "Introduction",
+                  "Array of Structures and Functions-Passing Individual Members",
+                  "Passing the Entire Structure",
+                  "Passing Structures through Pointers",
+                  "Self-referential Structures",
+                  "Dynamic memory Allocation"
+                ]
+              }
+            }
+          },
+          "2": {
+            "main_topic": {
+              "Linked Lists": {
+                "Linked Lists": [
+                  "Introduction to linked lists",
+                  "Operations on lists, singly linked lists",
+                  "Circular linked lists",
+                  "Doubly Linked lists",
+                  "Applications of linked lists: Polynomial Representation",
+                  "Evaluation of polynomials"
+                ]
+              }
+            }
+          },
+          "3": {
+            "main_topic": {
+              "Stacks": {
+                "Stacks": [
+                  "Introduction to Stacks",
+                  "Operations on Stack",
+                  "Linked representation of stacks",
+                  "Operations on a linked stack",
+                  "Applications of Stacks: Implementing Parentheses Checker",
+                  "Conversion of Expression: infix to postfix",
+                  "Evaluation of Expressions: prefix expression, postfix expression"
+                ]
+              },
+              "Recursion": {
+                "Recursion": [
+                  "Recursion fundamentals",
+                  "Factorial of a number",
+                  "Fibonacci series",
+                  "Tower of Hanoi",
+                  "GCD of two numbers"
+                ]
+              }
+            }
+          },
+          "4": {
+            "main_topic": {
+              "Queues": {
+                "Queues": [
+                  "Introduction to Queues",
+                  "Operations on Queue"
+                ]
+              },
+              "Types of Queues": {
+                "Types of Queues": [
+                  "Circular Queues",
+                  "Deques",
+                  "Priority Queues"
+                ]
+              },
+              "Hashing": {
+                "Hashing": [
+                  "Introduction",
+                  "Hash tables",
+                  "Hash functions",
+                  "Different hash functions",
+                  "Collisions: collision resolution by open addressing",
+                  "Collision Resolution by Chaining",
+                  "Applications of hashing"
+                ]
+              }
+            }
+          },
+          "5": {
+            "main_topic": {
+              "Trees": {
+                "Trees": [
+                  "Binary trees and terminology",
+                  "Tree traversals - preorder, inorder, postorder, level order",
+                  "Binary Search Tree operations",
+                  "AVL trees- Inserting a New Node in an AVL Tree",
+                  "Tries",
+                  "Heap concepts- binary heaps, heap Sort"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "P25CI303": {
+        "name": "AI Augmented OOP’s using Java",
+        "code": "P25CI303",
+        "course_outcomes": {
+          "CO1": "Explain core Java OOP principles and baseline code structures using AI generation tools and conversational assistants for compiler error debugging(Cognitive Level: K2 - Understand/Explain):",
+          "CO2": "Apply class hierarchies and complex inheritance mechanisms to build reusable programming logic optimized via automated refactoring engines.(Cognitive Level: K3 - Apply)",
+          "CO3": "Design modular, decoupled software architectures using packages, custom interfaces, and robust multi-tier exception-handling frameworks.(Cognitive Level: K6 - Create/Design)",
+          "CO4": "Formulate functional-style declarative expressions using Java Lambdas and Streams by analyzing legacy procedural loops with AI code work-spaces.(Cognitive Level: K4 - Analyze/Formulate)",
+          "CO5": "Create AI-optimized JSON data parser structures and vector-friendly storage configurations inside modern, operational Oracle AI Database environments. (Cognitive Level: K6 - Create):"
+        },
+        "units": {
+          "1": {
+            "main_topic": {
+              "Java Language": {
+                "Java Language": [
+                  "Object-Oriented Programming",
+                  "Two Paradigms",
+                  "Abstraction",
+                  "The Three OOP Principles",
+                  "A First Simple Program",
+                  "Entering the Program",
+                  "Compiling the Program",
+                  "A Closer Look at the First Sample Program",
+                  "A Second Short Program",
+                  "Introducing Classes",
+                  "Class Fundamentals",
+                  "The General Form of a Class",
+                  "A Simple class",
+                  "Declaring Objects",
+                  "Introducing Methods",
+                  "Adding a Method to the Box Class",
+                  "Returning a Value",
+                  "Adding a Method That Takes Parameters",
+                  "Constructors",
+                  "Parameterized Constructors",
+                  "The this Keyword",
+                  "Instance Variable Hiding",
+                  "Garbage Collection",
+                  "The finalize( ) Method"
+                ]
+              }
+            }
+          },
+          "2": {
+            "main_topic": {
+              "Methods & Inheritance": {
+                "Methods & Inheritance": [
+                  "A Closer Look at Methods and Classes",
+                  "Overloading Methods",
+                  "Overloading Constructors",
+                  "Using Objects as Parameters",
+                  "A Closer Look at Argument Passing",
+                  "Returning Objects",
+                  "Recursion",
+                  "Introducing Access Control",
+                  "Understanding static",
+                  "Introducing final",
+                  "Introducing Nested and Inner Classes",
+                  "Inheritance",
+                  "Inheritance Basics",
+                  "Member Access and Inheritance",
+                  "A Super class Variable Can Reference a Subclass Object",
+                  "Using super",
+                  "Using super to Call Superclass Constructors",
+                  "Creating a Multilevel Hierarchy",
+                  "Method Overriding"
+                ]
+              }
+            }
+          },
+          "3": {
+            "main_topic": {
+              "Packages and Interfaces, Packages": {
+                "Packages and Interfaces, Packages": [
+                  "Defining a Package",
+                  "Finding Packages and CLASSPATH",
+                  "A Short Package Example",
+                  "Access Protection",
+                  "An Access Example",
+                  "Importing Packages",
+                  "Interfaces",
+                  "Defining an Interface",
+                  "Implementing Interfaces",
+                  "Nested Interfaces",
+                  "Applying Interfaces",
+                  "Variables in Interfaces",
+                  "Interfaces Can Be Extended A More Practical Example"
+                ]
+              },
+              "Exception Handling": {
+                "Exception Handling": [
+                  "Exception-Handling Fundamentals",
+                  "Exception Types",
+                  "Uncaught Exceptions",
+                  "Using try and catch, displaying a Description of an Exception",
+                  "Multiple catch Clauses",
+                  "Nested try Statements, throw, throws",
+                  "Finally"
+                ]
+              }
+            }
+          },
+          "4": {
+            "main_topic": {
+              "Lambda expressions Modern Java": {
+                "Lambda expressions Modern Java": [
+                  "Lambda expressions",
+                  "Lambdas in a nutshell",
+                  "Where and how to use lambdas",
+                  "Functional interface",
+                  "Function descriptor",
+                  "Putting lambdas into practice: the execute-around pattern",
+                  "Step 1: Remember behavior parameterization",
+                  "Step 2: Use a functional interface to pass behaviors",
+                  "Step 3: Execute a behavior!",
+                  "Step 4: Pass lambdas",
+                  "Using functional interfaces",
+                  "Predicate",
+                  "Consumer",
+                  "Function",
+                  "Type checking, type inference, and restrictions",
+                  "Type checking",
+                  "Same lambda, different functional interfaces",
+                  "Type inference",
+                  "Using local variables"
+                ]
+              }
+            }
+          },
+          "5": {
+            "main_topic": {
+              "JSON Parsing": {
+                "JSON Parsing": [
+                  "Overview of JSON",
+                  "JSON Syntax and the Data It Represents JSON Compared with XML",
+                  "JSON in Oracle AI Database",
+                  "Overview of"
+                ]
+              },
+              "JSON in Oracle AI Database": {
+                "JSON in Oracle AI Database": [
+                  "Data Types for JSON Data",
+                  "JSON null and SQL NULL",
+                  "JSON Columns in Database Tables",
+                  "Use SQL with JSON Data",
+                  "Use PL/SQL with JSON Data",
+                  "Use JavaScript with JSON Data",
+                  "JSON Data Type",
+                  "JSON Data Type Constructor",
+                  "SQL/JSON Function JSON_SCALAR",
+                  "SQL/JSON Function JSON_SERIALIZE",
+                  "JSON Constructor",
+                  "JSON_SCALAR, and JSON_SERIALIZE: Summary",
+                  "Textual JSON Objects That Represent Extended Scalar Values",
+                  "Comparison and Sorting of JSON Data Type Values",
+                  "Comparison of SQL Values with JSON Data Type Values",
+                  "Oracle AI Database Support for JSON"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "P25CI304": {
+        "name": "Operating Systems",
+        "code": "P25CI304",
+        "course_outcomes": {
+          "CO1": "Understand the fundamental concepts and algorithms that underlie operating system.",
+          "CO2": "Apply Process Scheduling Algorithms, Disk Scheduling algorithms, Page replacement algorithms and Deadlock detection & avoidance techniques to solve Operating System Functionalities.",
+          "CO3": "Analyze the performance of different operating system algorithms/techniques."
+        },
+        "units": {
+          "1": {
+            "main_topic": {
+              "Introduction": {
+                "Introduction": [
+                  "Definition",
+                  "Computer-System Organization",
+                  "Computer-System Architecture",
+                  "Operating-System Operations"
+                ]
+              },
+              "Operating-System Structures": {
+                "Operating-System Structures": [
+                  "Operating-System Services",
+                  "User and Operating-System Interface",
+                  "System Calls",
+                  "Types of System Calls"
+                ]
+              },
+              "Processes": {
+                "Processes": [
+                  "Basic concept of Process",
+                  "Process Scheduling",
+                  "Operations on Processes",
+                  "Inter-process Communication"
+                ]
+              }
+            }
+          },
+          "2": {
+            "main_topic": {
+              "Threads and Concurrency": {
+                "Threads and Concurrency": [
+                  "Overview",
+                  "Multi core Programming",
+                  "Multithreading Models"
+                ]
+              },
+              "CPU Scheduling": {
+                "CPU Scheduling": [
+                  "Basic Concepts",
+                  "Scheduling Criteria",
+                  "Scheduling Algorithms",
+                  "Multi-processor scheduling"
+                ]
+              }
+            }
+          },
+          "3": {
+            "main_topic": {
+              "Synchronization Tools": {
+                "Synchronization Tools": [
+                  "Background",
+                  "Critical Section Problem",
+                  "Petersons solution",
+                  "Hardware support for synchronization",
+                  "Mutex Locks",
+                  "Semaphores"
+                ]
+              },
+              "Synchronization Examples": {
+                "Synchronization Examples": [
+                  "Classic problems of Synchronization-Bounded-buffer problem",
+                  "Readers-writers Problem",
+                  "Dining Philosophers problem"
+                ]
+              }
+            }
+          },
+          "4": {
+            "main_topic": {
+              "Deadlocks": {
+                "Deadlocks": [
+                  "System Model",
+                  "Deadlock Characterization",
+                  "Methods for Handling Deadlocks",
+                  "Deadlock Prevention",
+                  "Deadlock Avoidance",
+                  "Deadlock detection",
+                  "Recovery from deadlock"
+                ]
+              },
+              "Main Memory": {
+                "Main Memory": [
+                  "Background",
+                  "Contiguous Memory allocation",
+                  "Paging"
+                ]
+              }
+            }
+          },
+          "5": {
+            "main_topic": {
+              "Virtual Memory": {
+                "Virtual Memory": [
+                  "Background",
+                  "Demand Paging",
+                  "Copy-on-write",
+                  "Page Replacement: Basic Page replacement",
+                  "FIFO Page replacement",
+                  "Optimal Page replacement",
+                  "LRU Page replacement",
+                  "LRU- approximation page replacement",
+                  "Thrashing-Cause of thrashing, working set Model",
+                  "Page fault Frequency"
+                ]
+              },
+              "Mass-Storage Structure": {
+                "Mass-Storage Structure": [
+                  "Overview: Hard Disk drives",
+                  "HDD scheduling - FCFS",
+                  "SCAN C- SCAN",
+                  "Selection of Disk Scheduling Algorithm"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "P25CI305": {
+        "name": "Exploratory Data Analysis",
+        "code": "P25CI305",
+        "course_outcomes": {
+          "CO1": "Understand and explore the fundamental concepts of Data Exploration.",
+          "CO2": "Apply the computational approaches to perform Data Exploration.",
+          "CO3": "Analyze the different techniques to perform data exploration for a given application.",
+          "CO4": "Demonstrate exploratory data analysis on datasets and provide interpretations through relevant visualization tools.",
+          "CO5": "Understand and explore the fundamental concepts of Data Exploration."
+        },
+        "units": {
+          "1": {
+            "main_topic": {
+              "Introduction to Exploratory Data Analysis (EDA)": {
+                "Introduction to Exploratory Data Analysis (EDA)": [
+                  "Understanding data science",
+                  "The significance of EDA",
+                  "Steps in EDA",
+                  "Data Types: Numerical",
+                  "Discrete",
+                  "Continuous and Categorical data",
+                  "Data-Measurement Scales: Nominal",
+                  "Ordinal",
+                  "Interval",
+                  "Ratio",
+                  "Comparing EDA with Classical and Bayesian Analysis"
+                ]
+              },
+              "Data Visualization": {
+                "Data Visualization": [
+                  "Line",
+                  "Bar",
+                  "Histogram",
+                  "Scatter",
+                  "Pie and Table chart (for seaborn tips and Iris dataset)"
+                ]
+              }
+            }
+          },
+          "2": {
+            "main_topic": {
+              "Merging database - Style dataframes": {
+                "Merging database - Style dataframes": [
+                  "Concatenating along with an axis",
+                  "Using df.merge with an inner join",
+                  "Using the pd.merge() method with a left join",
+                  "Using the pd.merge() method with a right join",
+                  "Using pd.merge() methods with outer join",
+                  "Merging on index",
+                  "Reshaping and pivoting"
+                ]
+              },
+              "Transformation Techniques": {
+                "Transformation Techniques": [
+                  "Performing data deduplication",
+                  "Replacing values",
+                  "Handling missing data",
+                  "Renaming axis indexes"
+                ]
+              }
+            }
+          },
+          "3": {
+            "main_topic": {
+              "Descriptive Statistics": {
+                "Descriptive Statistics": [
+                  "Understanding statistics",
+                  "Measures of central tendency",
+                  "Measures of dispersion"
+                ]
+              },
+              "Grouping Datasets": {
+                "Grouping Datasets": [
+                  "Understanding groupby()",
+                  "Groupby mechanics",
+                  "Data aggregation",
+                  "Pivot tables"
+                ]
+              }
+            }
+          },
+          "4": {
+            "main_topic": {
+              "Correlation": {
+                "Correlation": [
+                  "Types of analysis – Understanding univariate",
+                  "Bivariate and multivariate analysis"
+                ]
+              },
+              "Time Series Analysis (TSA)": {
+                "Time Series Analysis (TSA)": [
+                  "Fundamentals of TSA",
+                  "Characteristics of TSA",
+                  "Time-based indexing",
+                  "Visualizing time series",
+                  "Grouping time series data and resampling time series data"
+                ]
+              }
+            }
+          },
+          "5": {
+            "main_topic": {
+              "Hypothesis testing": {
+                "Hypothesis testing": [
+                  "Hypothesis testing principle",
+                  "Types of hypothesis testing"
+                ]
+              },
+              "Regression": {
+                "Regression": [
+                  "Understanding regression",
+                  "Types of regression"
+                ]
+              },
+              "Model development and evaluation": {
+                "Model development and evaluation": [
+                  "Constructing a linear regression model",
+                  "Implementing a multiple linear regression model"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "4": {
+    "courses": {
+      "P25MACS401": {
+        "name": "Advanced Linear Algebra",
+        "code": "P25MACS401",
+        "course_outcomes": {
+          "CO1": "Analyze special matrices, eigenvalues, eigenvectors, and spectral properties for applications in computing, cryptography, and dynamical systems.",
+          "CO2": "Apply orthogonality, matrix decomposition (QR, SVD), and quadratic-form reduction techniques to least-squares approximation and data analysis problems.",
+          "CO3": "Apply multilinear algebra concepts, including dual spaces and bilinear forms, to problems in computer graphics, graph theory, and data science."
+        },
+        "units": {
+          "1": {
+            "main_topic": {
+              "Matrix theory": {
+                "Matrix theory": [
+                  "Special Matrices – Symmetric matrices",
+                  "Orthogonal matrices",
+                  "Complex matrices, unitary and normal matrices",
+                  "Involutory and Nilpotent matrices – properties and problems",
+                  "Block matrices",
+                  "Polynomial of matrices",
+                  "Matrix arithmetic modulo $p",
+                  "$ application to cryptography – Hill ciper and toy block ciper methods"
+                ]
+              }
+            }
+          },
+          "2": {
+            "main_topic": {
+              "Spectral Methods": {
+                "Spectral Methods": [
+                  "Geometrical interpretation of Eigenvalues and Eigenvectors",
+                  "Diagonalization of real symmetric matrices",
+                  "Application to matrix powers",
+                  "Solving recurrences",
+                  "System of linear differential equations",
+                  "The matrix exponential",
+                  "Complex Eigen values and Eigen vectors",
+                  "Minimal polynomials, minimal polynomial of block matrices"
+                ]
+              }
+            }
+          },
+          "3": {
+            "main_topic": {
+              "Matrix Factorization": {
+                "Matrix Factorization": [
+                  "Orthogonality and least square solutions: Real inner product spaces",
+                  "Angles and Orthogonality, orthonormal bases",
+                  "Gram-Schmidt orthogonalization process",
+                  "Orthogonal projections and generalized Fourier series",
+                  "Application to least square approximations and curve fitting"
+                ]
+              }
+            }
+          },
+          "4": {
+            "main_topic": {
+              "Decomposition and Quadratic forms": {
+                "Decomposition and Quadratic forms": [
+                  "QR decomposition",
+                  "Singular value decomposition",
+                  "Quadratic forms and Nature of the Quadratic Forms",
+                  "Quadratic form as a matrix product",
+                  "Positive definite and semi definite matrices",
+                  "Reduction of Quadratic form to canonical forms by Orthogonal Transformation",
+                  "Normal canonical form",
+                  "Rank, index and Signature"
+                ]
+              }
+            }
+          },
+          "5": {
+            "main_topic": {
+              "Multilinear Algebra": {
+                "Multilinear Algebra": [
+                  "Linear Functionals and the Dual Space",
+                  "Dual Basis",
+                  "Second Dual Space",
+                  "Annihilators",
+                  "Transpose of a linear Mapping",
+                  "Bilinear forms and matrices",
+                  "Change of basis and congruent matrices",
+                  "Symmetric bilinear forms and quadratic forms",
+                  "Sylvesters law of inertia",
+                  "Hermitian forms"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "P25CI402": {
+        "name": "Database Management System",
+        "code": "P25CI402",
+        "course_outcomes": {
+          "CO1": "Explain the concepts, architectures, models, and design principles of database systems.",
+          "CO2": "Design efficient database schemas by applying appropriate data modeling and normalization techniques.",
+          "CO3": "Develop database solutions using SQL and related database programming constructs for data definition, manipulation, and retrieval.",
+          "CO4": "Analyze mechanisms for transaction management, concurrency control, recovery, and security in database environments.",
+          "CO5": "Evaluate relational, NoSQL, and distributed database technologies for diverse application requirements."
+        },
+        "units": {
+          "1": {
+            "main_topic": {
+              "Database and Database Architecture": {
+                "Database and Database Architecture": [
+                  "Introduction, characteristics of the database approach",
+                  "Database models",
+                  "Schemas and Instances",
+                  "Three-Schema Architecture and Data Independence",
+                  "ER model: Entity",
+                  "Attributes",
+                  "Relationship",
+                  "Roles and Structural Constraints",
+                  "ER Diagrams",
+                  "ER-to-Relational Schema Mapping",
+                  "Relational"
+                ]
+              },
+              "Model": {
+                "Model": [
+                  "Relational Model Concepts and Relational Constraints"
+                ]
+              }
+            }
+          },
+          "2": {
+            "main_topic": {
+              "Basic SQL": {
+                "Basic SQL": [
+                  "Introduction",
+                  "DDL Commands",
+                  "DML commands",
+                  "DQL Commands with various operators and other commands",
+                  "Aggregation functions",
+                  "Group By",
+                  "Having",
+                  "Set operation",
+                  "Join operation",
+                  "Subqueries",
+                  "View",
+                  "Assertion",
+                  "Trigger"
+                ]
+              }
+            }
+          },
+          "3": {
+            "main_topic": {
+              "Basics of Functional Dependencies and Normalization for Relational Databases": {
+                "Basics of Functional Dependencies and Normalization for Relational Databases": [
+                  "Informal design guidelines for relation schema",
+                  "Functional Dependencies: Definition, types, closure of FD",
+                  "Normalization: 1NF",
+                  "2NF",
+                  "3NF",
+                  "BCNF"
+                ]
+              }
+            }
+          },
+          "4": {
+            "main_topic": {
+              "Introduction to Transaction Processing": {
+                "Introduction to Transaction Processing": [
+                  "Introduction",
+                  "Transaction states",
+                  "ACID properties",
+                  "Serializability: Conflict serializability, testing algorithms",
+                  "Concurrency Control Protocols: 2-phase locking protocols",
+                  "Timestamp ordering protocols",
+                  "Recovery Techniques: Log-based recovery, undo/redo, shadow paging"
+                ]
+              }
+            }
+          },
+          "5": {
+            "main_topic": {
+              "NoSQL Databases": {
+                "NoSQL Databases": [
+                  "Introduction",
+                  "CAP theorem",
+                  "BASE properties",
+                  "Key-Value database",
+                  "Document database",
+                  "Column-family database and Graph database"
+                ]
+              },
+              "Database Security & Emerging Trends": {
+                "Database Security & Emerging Trends": [
+                  "Authentication",
+                  "Authorization, access control"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "P25CI403": {
+        "name": "Design and Analysis of Algorithms",
+        "code": "P25CI403",
+        "course_outcomes": {
+          "CO1": "Explain and analyse the fundamentals of algorithms, asymptotic notations, and time complexity of recursive and non-recursive algorithms.",
+          "CO2": "Apply brute-force, decrease-and-conquer, divide-and-conquer, and space-time trade-off techniques to solve computational problems, and analyze their efficiency.",
+          "CO3": "Analyze transform-and-conquer, dynamic programming, greedy, backtracking, branch-and-bound, and approximation techniques, and evaluate their suitability for solving optimization and computationally challenging problems."
+        },
+        "units": {
+          "1": {
+            "main_topic": {
+              "Algorithm Foundations and Mathematical Analysis": {
+                "Algorithm Foundations and Mathematical Analysis": [
+                  "Algorithms",
+                  "Fundamentals of Algorithmic Problem Solving",
+                  "Fundamental Data Structures",
+                  "Analysis framework",
+                  "Asymptotic notations and efficiency classes",
+                  "Mathematical analysis of non-recursive algorithms with examples [Maximum Element",
+                  "Unique Elements]",
+                  "Mathematical analysis of recursive algorithms with examples [Factorial",
+                  "Tower of Hanoi]"
+                ]
+              }
+            }
+          },
+          "2": {
+            "main_topic": {
+              "Brute Force and Decrease-and-Conquer": {
+                "Brute Force and Decrease-and-Conquer": [
+                  "Brute-force strategy",
+                  "Selection sort and Brute-force string matching",
+                  "Exhaustive search [Travelling Salesman Problem",
+                  "Knapsack Problem]",
+                  "Depth First Search",
+                  "Breadth First Search",
+                  "Decrease-and-conquer strategy",
+                  "Insertion sort",
+                  "Topological sorting",
+                  "Decrease by-a-Constant Factor Algorithm: Binary Search",
+                  "Variable Size-Decrease Algorithms: Computing Median and the Selection Problem"
+                ]
+              }
+            }
+          },
+          "3": {
+            "main_topic": {
+              "Divide and Conquer": {
+                "Divide and Conquer": [
+                  "Merge sort",
+                  "Quick Sort",
+                  "Multiplication of Large Integers and Strassen’s Matrix Multiplication"
+                ]
+              },
+              "Space-time tradeoff": {
+                "Space-time tradeoff": [
+                  "Space – time tradeoff strategy",
+                  "Comparison counting sort",
+                  "Horspool algorithm",
+                  "Boyer–Moore algorithm",
+                  "Knuth-Morris-Pratt (KMP) Algorithm"
+                ]
+              }
+            }
+          },
+          "4": {
+            "main_topic": {
+              "Transform and Conquer": {
+                "Transform and Conquer": [
+                  "Pre-sorting",
+                  "Gaussian Elimination"
+                ]
+              },
+              "Dynamic programming": {
+                "Dynamic programming": [
+                  "Strategy",
+                  "Knapsack problem",
+                  "Warshall’s algorithm",
+                  "Floyd’s algorithm"
+                ]
+              },
+              "Greedy Technique": {
+                "Greedy Technique": [
+                  "Minimum spanning trees [Prim’s and Kruskal’s algorithms]",
+                  "Single-source shortest paths [Dijkstra’s algorithm]",
+                  "Huffman trees and codes"
+                ]
+              }
+            }
+          },
+          "5": {
+            "main_topic": {
+              "Advanced Search and Computational Complexity": {
+                "Advanced Search and Computational Complexity": [
+                  "Backtracking [n Queens Problem]",
+                  "Branch and Bound [Knapsack Problem",
+                  "Travelling Salesman Problem]",
+                  "Polynomial time",
+                  "Polynomial-time verification",
+                  "NP-completeness and reducibility",
+                  "NP- complete problems [Clique problem]",
+                  "Approximation algorithms [Vertex cover]"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "P25CI404": {
+        "name": "Machine Learning",
+        "code": "P25CI404",
+        "course_outcomes": {
+          "CO1": "Understand the basic concept of Machine Learning and data",
+          "CO2": "Apply the basic concept of Learning.",
+          "CO3": "Analyse various similarity – based learning and regression algorithms.",
+          "CO4": "Analyse various decision tree and rule based learning",
+          "CO5": "Apply the basics of Bayesian Model concepts and clustering techniques."
+        },
+        "units": {
+          "1": {
+            "main_topic": {
+              "Introduction to Machine Learning": {
+                "Introduction to Machine Learning": [
+                  "Need for Machine Learning",
+                  "Machine Learning Explained",
+                  "Machine Learning in relation to other fields",
+                  "Types of Machine Learning",
+                  "Challenges of Machine Learning",
+                  "Machine Learning Process"
+                ]
+              },
+              "Understanding Data": {
+                "Understanding Data": [
+                  "Data",
+                  "Big data analytics and types of analytics",
+                  "Big data Analysis framework",
+                  "Descriptive statistics",
+                  "Univariate data analysis and visualization",
+                  "Bivariate data and multivariate data",
+                  "Multivariate statistics",
+                  "Essential mathematics for multivariate data",
+                  "Overview of Hypothesis",
+                  "Featured Engineering and Dimensionality Reduction Techniques"
+                ]
+              }
+            }
+          },
+          "2": {
+            "main_topic": {
+              "Basics of Learning Theory": {
+                "Basics of Learning Theory": [
+                  "Introduction to Learning and its types",
+                  "Introduction to Computation Learning Theory",
+                  "Design of a Learning System",
+                  "Introduction to Concept Learning",
+                  "Induction Biases",
+                  "Modelling in Machine Learning",
+                  "Learning Frameworks"
+                ]
+              },
+              "Similarity – based Learning": {
+                "Similarity – based Learning": [
+                  "Introduction to similarity or Instance based Learning",
+                  "Nearest Neighbor Learning",
+                  "Weighted K – Nearest Neighbor Algorithm",
+                  "Nearest Centroid Classifier",
+                  "Locally Weighted Regression (LWR)"
+                ]
+              }
+            }
+          },
+          "3": {
+            "main_topic": {
+              "Regression Analysis": {
+                "Regression Analysis": [
+                  "Introduction to Regression",
+                  "Introduction to Linearity",
+                  "Correlation and Causation",
+                  "Introduction to Linear Regression",
+                  "Validation of Regression Methods",
+                  "Multiple Linear Regression",
+                  "Polynomial Regression",
+                  "Logistic Regression",
+                  "Reidge and Lasso Regression"
+                ]
+              },
+              "Decision Tree Learning": {
+                "Decision Tree Learning": [
+                  "Introduction to Decision Tree Learning Model",
+                  "Decision Tree Induction Algorithms",
+                  "Validation and Pruning of Decision Trees"
+                ]
+              }
+            }
+          },
+          "4": {
+            "main_topic": {
+              "Rule – based Learning": {
+                "Rule – based Learning": [
+                  "Introduction",
+                  "Sequential Covering Algorithm",
+                  "First Order Rule Learning",
+                  "Induction as Inverted Deduction",
+                  "Inverting Resolution",
+                  "Analytical Learning or Explanation based Learning",
+                  "Association Rule Mining"
+                ]
+              },
+              "Bayesian Learning": {
+                "Bayesian Learning": [
+                  "Introduction to probability based learning",
+                  "Fundamentals of Bayes Theorem",
+                  "Classification using Bayes Model",
+                  "Naïve Bayes Algorithm for continuous attributes"
+                ]
+              }
+            }
+          },
+          "5": {
+            "main_topic": {
+              "Probabilistic Graphical Models": {
+                "Probabilistic Graphical Models": [
+                  "Introduction",
+                  "Bayesian Belief Network",
+                  "Markov Chain",
+                  "Problems solved with HMM"
+                ]
+              },
+              "Clustering algorithms": {
+                "Clustering algorithms": [
+                  "Introduction to Clustering Approaches",
+                  "Proximity Measures",
+                  "Hierarchical Clustering Algorithms",
+                  "Partitional Clustering Algorithm",
+                  "Density-based Methods",
+                  "Grid-based Approach",
+                  "Probability Model-based Methods",
+                  "Cluster Evaluation Methods"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "P25CI405": {
+        "name": "IOS App Development with Swift",
+        "code": "P25CI405",
+        "course_outcomes": {
+          "CO1": "Explain the iOS application development environment and apply the fundamentals of the Swift programming language to develop simple applications.",
+          "CO2": "Design interactive and responsive user interfaces using SwiftUI components and layout techniques.",
+          "CO3": "Develop iOS applications using state management, MVVM architecture, networking APIs, and local data persistence.",
+          "CO4": "Integrate advanced SwiftUI features and device capabilities to build feature-rich, accessible, and high-performance applications.",
+          "CO5": "Test, deploy, publish, and maintain iOS applications using App Store guidelines and appropriate monetization strategies."
+        },
+        "units": {
+          "1": {
+            "main_topic": {
+              "Introduction to iOS Development & Swift Basics": {
+                "Introduction to iOS Development & Swift Basics": [
+                  "Introduction to iOS ecosystem",
+                  "Apple developer tools",
+                  "Installing and exploring Xcode",
+                  "Swift language overview",
+                  "Variables and constants",
+                  "Data types",
+                  "Operators",
+                  "Control structures (if, switch, loops)",
+                  "Functions and Optional"
+                ]
+              }
+            }
+          },
+          "2": {
+            "main_topic": {
+              "SwiftUI Fundamentals & UI Design": {
+                "SwiftUI Fundamentals & UI Design": [
+                  "Introduction to Swift UI",
+                  "Declarative UI design",
+                  "Views and modifiers",
+                  "Layout containers (HStack, VStack, ZStack)",
+                  "Text, images, shapes",
+                  "Navigation views",
+                  "Lists and forms",
+                  "Using Xcode preview canvas"
+                ]
+              }
+            }
+          },
+          "3": {
+            "main_topic": {
+              "Data Handling & App Architecture": {
+                "Data Handling & App Architecture": [
+                  "State management in SwiftUI",
+                  "Property wrappers (@State,@Binding,@ObservedObject)",
+                  "MVVM architecture",
+                  "Handling user inputs",
+                  "Working with JSON data",
+                  "Networking basics and APIs",
+                  "Data persistence (User Defaults, Core Data basics)"
+                ]
+              }
+            }
+          },
+          "4": {
+            "main_topic": {
+              "Advanced Swift UI & Device Features": {
+                "Advanced Swift UI & Device Features": [
+                  "Animations and transitions",
+                  "Gestures and interactions",
+                  "Creating reusable components",
+                  "Integrating device capabilities (camera, location)",
+                  "Multimedia handling",
+                  "Debugging tools",
+                  "Performance optimization",
+                  "Accessibility in apps"
+                ]
+              }
+            }
+          },
+          "5": {
+            "main_topic": {
+              "Testing, Deployment & Monetization": {
+                "Testing, Deployment & Monetization": [
+                  "App testing methods",
+                  "Debugging techniques",
+                  "Preparing apps for release",
+                  "Apple Developer Program",
+                  "App Store submission process",
+                  "App marketing strategies",
+                  "Monetization models (ads, paid apps, in-app purchases)",
+                  "App maintenance and updates"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

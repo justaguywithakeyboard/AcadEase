@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local verification SQLite DB
+db/local_verify.db
+
+# Node / Next.js / Cloudflare build artifacts & local env
+**/node_modules/
+acadease/.next/
+acadease/.env.local
+acadease/out/
+web/.cloudflare/
+web/.wrangler/
+*.tsbuildinfo
+
+# Scraped question paper archives (PDFs + extracted Markdown)
+downloads_new/
+downloads_old/
+cse/
+aiml/
+*.pdf
+*.docx
+
+# Local SQLite & heavy generated artifacts
+parsed_lib.db*
+db/local_verify.db
+data/*.json
+data/*.md
+o.md
+chat_history.md

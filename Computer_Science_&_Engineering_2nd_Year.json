@@ -1,0 +1,1548 @@
+{
+  "parent_id": 7,
+  "collection_id": 12,
+  "collection_name": "2nd Year",
+  "items": [
+    {
+      "title": "Analysis & Design of Algorithms",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1622,
+                  "files": [
+                    "a430a4c2-3ed4-45a8-972e-f621de63face"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1382,
+                  "files": [
+                    "0b6e1550-e8a3-4db6-bf47-2d9fd87911d0"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-08",
+              "items": [
+                {
+                  "itemNum": 378,
+                  "files": [
+                    "9f48c456-fa09-4db7-b7d6-fcc02fbe284c"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Applied Mathematical Methods",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1687,
+                  "files": [
+                    "c85b21b4-0ecb-4ced-91ef-75d4877bd329"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AVR Microcontroller",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-06",
+              "items": [
+                {
+                  "itemNum": 1282,
+                  "files": [
+                    "7beea79e-0ed8-4679-89e2-5cee7d08610f"
+                  ]
+                },
+                {
+                  "itemNum": 1281,
+                  "files": [
+                    "034ac244-59a4-4f15-aed4-33ca2291cc27"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1623,
+                  "files": [
+                    "8769f0f0-79f5-413a-af53-014a79676236"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 951,
+                  "files": [
+                    "27bcbb1d-1e46-40dd-9db3-519a68f63e96"
+                  ]
+                },
+                {
+                  "itemNum": 950,
+                  "files": [
+                    "ec9e81b0-a8b1-4236-9dc9-facb4857777a"
+                  ]
+                },
+                {
+                  "itemNum": 889,
+                  "files": [
+                    "15d1b22d-9e20-4152-b58b-23b73e613f39"
+                  ]
+                },
+                {
+                  "itemNum": 733,
+                  "files": [
+                    "5d0d22f9-5429-4eec-bb8f-683eb1bd5e59"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1386,
+                  "files": [
+                    "cc6b9f44-80de-47bb-8e1b-1a4008a5c9d4"
+                  ]
+                },
+                {
+                  "itemNum": 1385,
+                  "files": [
+                    "d274a87b-fc64-4e09-ba8f-174d264928c2"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-08",
+              "items": [
+                {
+                  "itemNum": 380,
+                  "files": [
+                    "d4fb0ac9-9f9a-4a85-9401-9028dab717a0"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Biology for Engineers",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2525,
+                  "files": [
+                    "42310885-ab53-49ea-ad8d-7937b2d632ee"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1896,
+                  "files": [
+                    "c1b1a38a-2bce-4b2c-9104-1b2a369f872a"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Complex Analysis, Statistics Probability & Numerical Techniques",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2062,
+                  "files": [
+                    "8762e8e6-8faf-4ef6-a83b-eda97dd8ba1f"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Computer Organization",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2676,
+                  "files": [
+                    "7e1922f0-ed88-418b-887b-5d1db113eea9"
+                  ]
+                },
+                {
+                  "itemNum": 2541,
+                  "files": [
+                    "4afdadb3-7173-4fd8-989e-d0916f06662b"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2434,
+                  "files": [
+                    "73d6b8af-3428-4bfe-be92-7094945fd6b9"
+                  ]
+                },
+                {
+                  "itemNum": 2040,
+                  "files": [
+                    "19957459-18d1-4e46-b4af-17e4104ef558"
+                  ]
+                },
+                {
+                  "itemNum": 1880,
+                  "files": [
+                    "91e20d36-c0e2-4170-a975-4e21451b1897"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2283,
+                  "files": [
+                    "ec5b829b-45e8-4ed9-a978-7f119c97f69d"
+                  ]
+                },
+                {
+                  "itemNum": 2196,
+                  "files": [
+                    "67b431c1-06f9-48a1-af94-7493faef4fe5"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1006,
+                  "files": [
+                    "0c70e10e-c4b9-41a4-99a9-1cc778689377"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-03",
+              "items": [
+                {
+                  "itemNum": 553,
+                  "files": [
+                    "86cd57a3-4a9f-419e-8fc5-8568bf25ff3e"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 585,
+                  "files": [
+                    "ec73059b-e39b-4f4a-89a1-603a1e6f9370"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-04",
+              "items": [
+                {
+                  "itemNum": 586,
+                  "files": [
+                    "de3f19ab-5b82-4f1a-84f0-0c785c2b30cf"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-04",
+              "items": [
+                {
+                  "itemNum": 159,
+                  "files": [
+                    "6a3b473f-d052-4961-a7c1-b83c1bb0f5ed"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 234,
+                  "files": [
+                    "5872745f-11ee-4b3e-9013-80a96f71c955"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Constitution of India & Professional Ethics",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 732,
+                  "files": [
+                    "a24b9d9f-dbc0-405f-84e5-c0c8fb2ee7ef"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1627,
+                  "files": [
+                    "ab041e1f-3c82-441b-88c5-a739bdf9f7fc"
+                  ]
+                },
+                {
+                  "itemNum": 1593,
+                  "files": [
+                    "03bcacb0-7a76-4b13-a52b-d2d51731c8cb"
+                  ]
+                },
+                {
+                  "itemNum": 1589,
+                  "files": [
+                    "e4b70976-53e7-477f-a631-48ebb965a570"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data Communication",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2377,
+                  "files": [
+                    "a7c14d6b-06b5-421b-96a6-590b60428d59"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1383,
+                  "files": [
+                    "e7845755-e19a-41d6-83d7-a13b3161814f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-08",
+              "items": [
+                {
+                  "itemNum": 379,
+                  "files": [
+                    "87512a90-67ac-4bae-b2d0-fe690dad2ac0"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data Structures",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2675,
+                  "files": [
+                    "447e0694-ed0d-4ef6-944f-a21b9c1c5b74"
+                  ]
+                },
+                {
+                  "itemNum": 2540,
+                  "files": [
+                    "dd6feaf4-b9ea-443e-be06-83989a2ba109"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-06",
+              "items": [
+                {
+                  "itemNum": 1188,
+                  "files": [
+                    "66d44549-4cf0-4f19-89bd-459c9d17e32d"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2433,
+                  "files": [
+                    "5697e215-117a-4227-8934-9aacf2536210"
+                  ]
+                },
+                {
+                  "itemNum": 2041,
+                  "files": [
+                    "41eb83d9-2542-4756-9f86-1c35743cc12d"
+                  ]
+                },
+                {
+                  "itemNum": 2029,
+                  "files": [
+                    "f9f37487-b5d9-42c4-b152-51e1a40c9700"
+                  ]
+                },
+                {
+                  "itemNum": 1881,
+                  "files": [
+                    "922f0503-dca6-42b1-9182-63d37b905b1d"
+                  ]
+                },
+                {
+                  "itemNum": 1620,
+                  "files": [
+                    "03a116da-5694-4ced-b3c5-c8daad6308e1"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2282,
+                  "files": [
+                    "69e78129-5eeb-491d-b522-87e52c8af221"
+                  ]
+                },
+                {
+                  "itemNum": 2195,
+                  "files": [
+                    "3a743fe5-3709-4748-a85f-1b8e479b6894"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2033,
+                  "files": [
+                    "b9531d49-8887-4f48-a565-f58c616fdec4"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1005,
+                  "files": [
+                    "a4c13922-a12d-4b77-bb78-72bee0ea971f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-03",
+              "items": [
+                {
+                  "itemNum": 552,
+                  "files": [
+                    "288105ae-2219-442b-909b-2353f05d2625"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 584,
+                  "files": [
+                    "e2e0344b-dd70-416f-9088-1b5f40b8e326"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-04",
+              "items": [
+                {
+                  "itemNum": 583,
+                  "files": [
+                    "4d52f6eb-c28b-4b23-9aa2-9d229f699380"
+                  ]
+                },
+                {
+                  "itemNum": 560,
+                  "files": [
+                    "9e4f32c5-0799-47c2-b7e8-3e3c671ae19d"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-04",
+              "items": [
+                {
+                  "itemNum": 172,
+                  "files": [
+                    "c12b2da0-746c-4723-b43f-af94234a5870"
+                  ]
+                },
+                {
+                  "itemNum": 157,
+                  "files": [
+                    "90f9f698-bf02-4a19-8bd2-655fc5760608"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 232,
+                  "files": [
+                    "ce2040bd-b91e-4105-80dc-189e8ea1a5fb"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Database Management System",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2378,
+                  "files": [
+                    "ce7d4289-f1d6-4fe3-8ce8-98589a52e073"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1407,
+                  "files": [
+                    "e9a9abcc-ca59-4096-b0aa-56675c93f33f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-06",
+              "items": [
+                {
+                  "itemNum": 1253,
+                  "files": [
+                    "b4690f3e-64f2-4fc7-8a04-74d0a047927a"
+                  ]
+                },
+                {
+                  "itemNum": 1190,
+                  "files": [
+                    "126fde68-3e38-48ad-9313-ea2ea7f5f6c3"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 948,
+                  "files": [
+                    "f7681551-0629-4684-8653-3c1627527a75"
+                  ]
+                },
+                {
+                  "itemNum": 743,
+                  "files": [
+                    "79224178-5352-44be-bf22-8e1a6b8f019c"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2049,
+                  "files": [
+                    "8025e13c-97a1-4ab4-bcf9-7927a793b2f2",
+                    "a7e01dc2-56d7-4fa2-aa06-a5af35f0555d"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-09",
+              "items": [
+                {
+                  "itemNum": 1632,
+                  "files": [
+                    "ce1ddfd2-fa9d-4bb1-b411-246c840036a1"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1634,
+                  "files": [
+                    "f79b34a9-40f2-4dca-9ab9-242c9addb13c"
+                  ]
+                },
+                {
+                  "itemNum": 1387,
+                  "files": [
+                    "ca81fc52-4fa8-45c1-b47b-408ac42f948b"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-08",
+              "items": [
+                {
+                  "itemNum": 382,
+                  "files": [
+                    "9a877942-b46e-4d88-9bf6-2dcbdd15576f"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Information Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 947,
+                  "files": [
+                    "fe15ed80-d213-4bf3-8df8-f5790687ec6c"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Design & Analysis of Algorithms",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2438,
+                  "files": [
+                    "40824f9d-7f07-440b-848e-e0e525e8cc2d"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1406,
+                  "files": [
+                    "dac594d4-8dc9-49a2-bb0a-cf4025b4773c"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 886,
+                  "files": [
+                    "90eb5fa9-97ff-4d47-94e5-6d625c1fbfa9"
+                  ]
+                },
+                {
+                  "itemNum": 740,
+                  "files": [
+                    "06a36a56-e530-4fef-85da-b69a28f1ae38"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-09",
+              "items": [
+                {
+                  "itemNum": 1631,
+                  "files": [
+                    "c09d6f29-ac8b-46af-a54a-f10772f00b23"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Design & Analysis of AlgorithmsDesign & Analysis of Algorithms",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 945,
+                  "files": [
+                    "0995fd72-0854-43d1-9c61-76b41db1d5d2"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Digital Logic Design",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2542,
+                  "files": [
+                    "3753eae8-87e5-4752-ae1c-a0007f8b2101"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2435,
+                  "files": [
+                    "846d1bc7-eb14-4d68-ae47-bca9eaba94fd"
+                  ]
+                },
+                {
+                  "itemNum": 2039,
+                  "files": [
+                    "ef469d6f-8fc1-4a74-92da-cda539cded65"
+                  ]
+                },
+                {
+                  "itemNum": 1879,
+                  "files": [
+                    "22913cca-b815-4c1b-ac15-fd4d6397e9b4"
+                  ]
+                },
+                {
+                  "itemNum": 1619,
+                  "files": [
+                    "a69a9016-6efe-4795-b9de-24608d6e5f3c"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2284,
+                  "files": [
+                    "aa673be3-59c2-4d67-b6e4-a6a8df75ad95"
+                  ]
+                },
+                {
+                  "itemNum": 2197,
+                  "files": [
+                    "8a68bd26-2d77-430a-912a-3c105032a3ab"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2020,
+                  "files": [
+                    "ed5a1a59-9303-4eac-a57a-0c75695cf95f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1007,
+                  "files": [
+                    "fb0b1204-2d3b-4012-8f64-a511b4591145"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-03",
+              "items": [
+                {
+                  "itemNum": 551,
+                  "files": [
+                    "bbb6c905-065f-4ae5-b0ae-a0441d7d9759"
+                  ]
+                },
+                {
+                  "itemNum": 401,
+                  "files": [
+                    "4000f459-55e6-4a44-ab49-5e022c410fa0"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 581,
+                  "files": [
+                    "3d85c78e-efb4-4eeb-9b58-8434bdd680d5"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-04",
+              "items": [
+                {
+                  "itemNum": 582,
+                  "files": [
+                    "1770929f-eca3-4250-87d0-bf2faefe6211"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 231,
+                  "files": [
+                    "71215521-4e27-41b5-8858-d7975259e213"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Digital Systems Design",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2679,
+                  "files": [
+                    "2e929169-6858-4f23-a865-c1a661ca6c5f"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Discrete Mathematical Structures",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2023-03",
+              "items": [
+                {
+                  "itemNum": 558,
+                  "files": [
+                    "60a347c1-abb3-4d72-813e-18277b01fcc6"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 587,
+                  "files": [
+                    "dd111f56-934e-423d-a7a7-9c82dcfa5d38"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-04",
+              "items": [
+                {
+                  "itemNum": 588,
+                  "files": [
+                    "0cbfad94-c41b-4e81-8cb7-bbe2586d7baf"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-04",
+              "items": [
+                {
+                  "itemNum": 158,
+                  "files": [
+                    "4e693114-6d43-4f9f-938a-cf7b4704a4d9"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 233,
+                  "files": [
+                    "e76a9b00-e942-47ed-ab71-9e48b7ab74ae"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Discrete Mathematics & Graph Theory",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2677,
+                  "files": [
+                    "7c5c0a41-cb45-4d79-94ba-3f1a8df64fe7"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills (EES) - III",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1827,
+                  "files": [
+                    "905c4179-7ab1-4a15-9df8-fd6b5423e56f"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills - III",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2312,
+                  "files": [
+                    "8dcb9961-d837-4e82-a55a-da7941ddecbe"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills - IV",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 901,
+                  "files": [
+                    "4628899e-0e9f-4eb2-8998-c08ec5273848"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Engineering Mathematics - IV",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2022-03",
+              "items": [
+                {
+                  "itemNum": 1170,
+                  "files": [
+                    "975582f1-1d9c-4076-b214-b6d48391cfcc"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Innovation & Design Thinking",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2052,
+                  "files": [
+                    "e143358b-ffa4-41d9-b152-86e6c9ff880a"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2192,
+                  "files": [
+                    "a7530c28-f363-4845-9ec8-7fd328e62666"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mathematical & Numerical Technique",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1523,
+                  "files": [
+                    "0c9f085f-e4c1-4eaa-a726-a22d735e039c"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Object Oriented Programming with C++",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2021-04",
+              "items": [
+                {
+                  "itemNum": 173,
+                  "files": [
+                    "a786dcb2-2d39-47ba-b0ac-093f43621bec"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Object Oriented Programming with JAVA",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2678,
+                  "files": [
+                    "ada8ccd5-fcdc-468d-993e-95c0556e351b"
+                  ]
+                },
+                {
+                  "itemNum": 2543,
+                  "files": [
+                    "dce4bbb0-b113-459d-85df-e3452a43dae8"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2436,
+                  "files": [
+                    "7683c6c8-421a-4e1a-8300-b9b5e3cd7af4"
+                  ]
+                },
+                {
+                  "itemNum": 2038,
+                  "files": [
+                    "5bf27c41-73d7-40e0-979c-80fe41ab02ec"
+                  ]
+                },
+                {
+                  "itemNum": 1878,
+                  "files": [
+                    "410abb34-ec68-4a1f-9689-1d270ef7edbe"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2285,
+                  "files": [
+                    "f0253826-0cad-46ee-a375-d1fd85b7535b"
+                  ]
+                },
+                {
+                  "itemNum": 2198,
+                  "files": [
+                    "9d0ab8a1-b036-44f5-b065-08f3681cb90a"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1008,
+                  "files": [
+                    "f8d69a3f-5b13-444b-a57c-fbc0ea46a017"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-03",
+              "items": [
+                {
+                  "itemNum": 559,
+                  "files": [
+                    "4dc80890-e590-45a1-8065-e3fe80f92e05"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-04",
+              "items": [
+                {
+                  "itemNum": 589,
+                  "files": [
+                    "1ec4d90f-4d8f-410e-a2f1-529a194bdb37"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 235,
+                  "files": [
+                    "3da502c3-be66-47aa-b4eb-4024f22352ba"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Theory of Computation",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2437,
+                  "files": [
+                    "a6163621-a6ba-43d6-b60b-b559aafb2959"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1405,
+                  "files": [
+                    "078f487e-1265-4ebf-bcc1-7f51f2df30a1"
+                  ]
+                },
+                {
+                  "itemNum": 1404,
+                  "files": [
+                    "19dc1589-c147-4cda-b731-553aa8204839"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-06",
+              "items": [
+                {
+                  "itemNum": 1189,
+                  "files": [
+                    "e1fbc8b3-ab12-405a-8804-c8a575201e85"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1621,
+                  "files": [
+                    "c4e216eb-4a31-4eed-997d-0b844a9a9b22"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 892,
+                  "files": [
+                    "a02b967b-d07b-45da-846f-c54a372a9c97"
+                  ]
+                },
+                {
+                  "itemNum": 738,
+                  "files": [
+                    "c057c095-4724-46cd-a844-7f57b5c20cbb"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-09",
+              "items": [
+                {
+                  "itemNum": 1630,
+                  "files": [
+                    "0d04e1a6-ba34-4aa3-9f72-30ed459c410b"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1595,
+                  "files": [
+                    "efd7c1b8-9f34-443e-b231-bff5dbab4a88"
+                  ]
+                },
+                {
+                  "itemNum": 1352,
+                  "files": [
+                    "6e3f7d12-3978-449e-8127-4847b8afb1a9"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-08",
+              "items": [
+                {
+                  "itemNum": 377,
+                  "files": [
+                    "6a6c7eb4-995d-4a3b-a1be-3de12bc6d55e"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-04",
+              "items": [
+                {
+                  "itemNum": 565,
+                  "files": [
+                    "b80b0a15-b43f-4c89-ab8c-9ff0e8d9b090"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-08",
+              "items": [
+                {
+                  "itemNum": 357,
+                  "files": [
+                    "6984be14-e8b5-434b-9ff8-942a370b4447"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Transform & Numerical Analysis",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1949,
+                  "files": [
+                    "5e4f5b9d-fb8c-4989-842a-506cbda25455"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Transform Calculus, Fourier series & Numerical Techniques",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2157,
+                  "files": [
+                    "5d1c93df-fe2c-4b5e-b972-ee38bae3d012"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Transforms & Series",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1800,
+                  "files": [
+                    "cff669ca-678e-42ba-9d2a-f67f2dbacec3"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

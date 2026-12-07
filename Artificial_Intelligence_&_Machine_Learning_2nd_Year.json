@@ -1,0 +1,634 @@
+{
+  "parent_id": 3,
+  "collection_id": 22,
+  "collection_name": "2nd Year",
+  "items": [
+    {
+      "title": "Artificial Intelligence",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2674,
+                  "files": [
+                    "7e05b451-e2b6-4155-8ce3-16cb8ebc7aad"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Complex Analysis, Statistics Probability & Numerical Techniques",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2057,
+                  "files": [
+                    "bd029112-9faa-4cf9-8597-5f192aeb3f7b"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Computer Networks",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1372,
+                  "files": [
+                    "9e7d1dcd-ad29-4b78-a55c-b2e85956f4d0"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Computer Science & Engineering (AI&ML)",
+          "groups": [
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 884,
+                  "files": [
+                    "6b2156c0-ca3a-47cc-8458-fc56896a8499"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Computer Science & Engineering(AIMLA)",
+          "groups": [
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 943,
+                  "files": [
+                    "3f3b216f-4bba-4e88-910f-f7fe794b835f"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data Structures",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2670,
+                  "files": [
+                    "f5b4edcd-9283-48fe-87f9-6829d842e062"
+                  ]
+                },
+                {
+                  "itemNum": 2500,
+                  "files": [
+                    "a0fea07a-d0c4-4687-9712-8af3cd988dbd"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1910,
+                  "files": [
+                    "041602e2-8135-48d4-a744-e7c229212dd4"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2280,
+                  "files": [
+                    "f3ce3914-b48c-4652-9058-750f74ec8096"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Database Management System",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1374,
+                  "files": [
+                    "694ec387-cce6-422b-bec5-a3541e23e83c"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Computer Science & Engineering(AIMLA)",
+          "groups": [
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 949,
+                  "files": [
+                    "89364ec3-99a8-49f3-8658-7a7c512e43f0"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Design & Analysis of Algorithms",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1373,
+                  "files": [
+                    "0dd8254e-4833-4d6c-b1e8-b262e641482a"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Digital Design & Computer Organization",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2671,
+                  "files": [
+                    "777717c3-51eb-4b96-810f-518bb38eddd7"
+                  ]
+                },
+                {
+                  "itemNum": 2501,
+                  "files": [
+                    "48b64adb-fe8f-4d0b-9477-ffa4a9cc65b8"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1909,
+                  "files": [
+                    "1fd2e855-7f72-44c2-bbfd-6e4a7f769510"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2277,
+                  "files": [
+                    "780aec9a-3e4b-4863-a252-ae72cd899d0b"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills (EES) - III",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1829,
+                  "files": [
+                    "602a7475-dcea-4fab-8100-4020be579253"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills - III",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2311,
+                  "files": [
+                    "62d21eeb-250f-48d9-82a3-671c97442d2d"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills - IV",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1463,
+                  "files": [
+                    "e99d9b78-95fa-46e9-a794-711947d62753"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Computer Science & Engineering(AIMLA)",
+          "groups": [
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 902,
+                  "files": [
+                    "db1d7223-e91a-4ee4-93f7-15f692e14cd5"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Innovation & Design Thinking",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2045,
+                  "files": [
+                    "40fd8f6c-ea87-4b72-9bc6-d312d19ae45f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2191,
+                  "files": [
+                    "e861bde7-43be-4e40-863a-3abafe44a9e6"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Introduction to Artificial Intelligence",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1375,
+                  "files": [
+                    "808e7c0d-60c0-435c-9a68-74763a3cd6a7"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Computer Science & Engineering(AIMLA)",
+          "groups": [
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 944,
+                  "files": [
+                    "06a7c57b-1f83-4d63-92f1-f0ede6288f67"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Linear Algebra",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1527,
+                  "files": [
+                    "e5bb6e77-74b7-4cdd-a658-1420a7f3bbc5"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Operating System",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1908,
+                  "files": [
+                    "88faa762-fbbf-47f8-a93a-f4acb4c6d376"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2278,
+                  "files": [
+                    "62f1371b-d6e0-44d6-adea-52faacc166d7"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Operating Systems",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2672,
+                  "files": [
+                    "3973a98f-228a-4c97-a8fe-d2949afabc30"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Probability & Statistics",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1795,
+                  "files": [
+                    "0057e5fb-bde4-43ed-9fdc-72caf2fa5c12"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Python Programming for Data Science",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2502,
+                  "files": [
+                    "bf6c91d5-37e2-48d6-818b-7e536b3e8240"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1907,
+                  "files": [
+                    "311c5fd7-fc36-4f4a-8854-88310009cbd5"
+                  ]
+                },
+                {
+                  "itemNum": 1906,
+                  "files": [
+                    "1006493b-dd45-4e4d-b7c3-cb552847953d"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2279,
+                  "files": [
+                    "7533b412-81fc-4273-b7d7-f3d20b7c36e1"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Python Programming For Machine Learning",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2673,
+                  "files": [
+                    "bc532fa7-f7cf-4024-bed4-696aec6c88c3"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Transform & Numerical Analysis",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1943,
+                  "files": [
+                    "bbc6eb23-45ff-449f-956b-5cbc83956182"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Transform Calculus, Fourier series & Numerical Techniques",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2159,
+                  "files": [
+                    "8af3049c-20e1-4441-8acc-36509104fc32"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Transforms & Series",
+      "data_json": [
+        {
+          "author": "Artificial Intelligence & Machine learning",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1803,
+                  "files": [
+                    "b465ad26-1ab5-433f-b502-9421b8ad4d46"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1302 @@
+{
+  "parent_id": 9,
+  "collection_id": 14,
+  "collection_name": "2nd Year",
+  "items": [
+    {
+      "title": "Analog & Digital Communication",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1413,
+                  "files": [
+                    "a17af003-28e5-47d8-a62a-8c6c75433f8c"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-06",
+              "items": [
+                {
+                  "itemNum": 1263,
+                  "files": [
+                    "1c195d92-1d20-4dfe-8ade-1f93d2b0b447"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 897,
+                  "files": [
+                    "49601742-0f35-4f82-8ce2-734e6e389393"
+                  ]
+                },
+                {
+                  "itemNum": 759,
+                  "files": [
+                    "6e625b35-3c23-402e-a7a5-73a193617521"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1640,
+                  "files": [
+                    "cfa3c6ae-5246-4249-8519-09de1ad42aea"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-08",
+              "items": [
+                {
+                  "itemNum": 364,
+                  "files": [
+                    "4c6b4afe-726b-46ca-a25e-a60663166e68"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Analog Electronic Circuits",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-06",
+              "items": [
+                {
+                  "itemNum": 1214,
+                  "files": [
+                    "d87cb785-14bb-4b85-b54a-5ad9e95e394f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2108,
+                  "files": [
+                    "44aba418-4e12-478d-b89e-87ecf473cf29"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-04",
+              "items": [
+                {
+                  "itemNum": 626,
+                  "files": [
+                    "a06c7a24-634c-4364-99b0-e99c2243995a"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 257,
+                  "files": [
+                    "7ff362e5-e63a-4d17-a36c-91ca8a029bdd"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Analog Electronics Circuits",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1655,
+                  "files": [
+                    "2c417884-72fd-439f-9ada-d821951a8810"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Analog Integrated Circuits",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2685,
+                  "files": [
+                    "79293153-b403-405a-9b95-7dc45c1efa2c"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Applied Mathematical Methods",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1689,
+                  "files": [
+                    "73ba284f-56f9-4aa7-884e-a50eb7cf2b76"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Biology for Engineers",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2526,
+                  "files": [
+                    "d60623ee-2583-4511-bbf2-b93f8934134e"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Circuit Theory",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2575,
+                  "files": [
+                    "0054f207-2bce-4404-bb61-fe5a9c99b567"
+                  ]
+                },
+                {
+                  "itemNum": 2459,
+                  "files": [
+                    "dc957e5d-17ee-4e76-9c92-66874b1268c1"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2004,
+                  "files": [
+                    "8f3ea137-01f7-41ff-9991-157bcb7b4e6a"
+                  ]
+                },
+                {
+                  "itemNum": 1858,
+                  "files": [
+                    "ff498579-d7a0-45c1-bf73-0a45c5a83024"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2291,
+                  "files": [
+                    "9809a207-1ed4-42b6-9a5e-415c243da6dc"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Complex Analysis, Statistics Probability & Numerical Techniques",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2061,
+                  "files": [
+                    "326f1e58-3577-4529-bb62-2cb659aca4fe"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Computer Organization",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2687,
+                  "files": [
+                    "dc490976-c617-427e-adfb-fc9e1cd70bbb"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Control System",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1504,
+                  "files": [
+                    "17be5bf8-86be-4f32-994b-f0dbecd55f9b"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Digital Design & Verilog",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2688,
+                  "files": [
+                    "f751d01d-d977-4e4f-8ecb-0aee9d4c6131"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Digital Design Using Verilog HDL",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1314,
+                  "files": [
+                    "ffb92026-aaf6-44eb-8c31-15f8829ab1c3"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-06",
+              "items": [
+                {
+                  "itemNum": 1313,
+                  "files": [
+                    "c4a3b2b2-378b-42f3-92c9-ba571a6e9344"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 959,
+                  "files": [
+                    "73679c5a-f32d-434b-b4dd-15dca6c789c5"
+                  ]
+                },
+                {
+                  "itemNum": 899,
+                  "files": [
+                    "b5fb7766-4a8a-48ce-8cc0-e9401a879373"
+                  ]
+                },
+                {
+                  "itemNum": 761,
+                  "files": [
+                    "0eae4e77-2b80-4b21-8e87-b2aa9a3c2e67"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-08",
+              "items": [
+                {
+                  "itemNum": 366,
+                  "files": [
+                    "1988b4d2-3145-47e4-a9aa-5b3dc3a1f393"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Digital Electronic Circuits",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2398,
+                  "files": [
+                    "f1978751-3660-4ca2-9d2f-234e51e4d0a9"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-06",
+              "items": [
+                {
+                  "itemNum": 1215,
+                  "files": [
+                    "838a4562-c69e-4d0e-8e59-b1e85165ddb9"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2109,
+                  "files": [
+                    "18f3c94c-9912-4eeb-a1cb-3706e785b633"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-04",
+              "items": [
+                {
+                  "itemNum": 627,
+                  "files": [
+                    "da62a8ba-ad2f-4f48-a051-642317660d26"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 258,
+                  "files": [
+                    "08235ed2-7cef-4923-8397-3d4fea1adf92"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Digital Logic Design",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2576,
+                  "files": [
+                    "00489278-9522-4f51-8a58-2b08f06c7722"
+                  ]
+                },
+                {
+                  "itemNum": 2460,
+                  "files": [
+                    "ef185d17-ee16-4500-9775-61cc3c0d63c5"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2003,
+                  "files": [
+                    "abcd8608-8f8a-4b8d-a264-e49eebde958d"
+                  ]
+                },
+                {
+                  "itemNum": 1857,
+                  "files": [
+                    "37b10008-fb6c-4492-90fe-041a8b457849"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2292,
+                  "files": [
+                    "4ce5dd98-0f9f-49d1-b681-86b23de44db9"
+                  ]
+                },
+                {
+                  "itemNum": 2224,
+                  "files": [
+                    "e4dbe5a5-bf5a-4ad3-b20b-ddf33ce24fb4"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1016,
+                  "files": [
+                    "ffb04c1e-37ae-4844-885b-132b1b53dc47"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Digital Signal Processing",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2399,
+                  "files": [
+                    "d8f9df85-5773-4018-b276-056d56040f66"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1500,
+                  "files": [
+                    "c0e6549b-ea28-4d1a-84ea-d830168ecdd3"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-08",
+              "items": [
+                {
+                  "itemNum": 367,
+                  "files": [
+                    "d9d2f1d4-e2cd-499f-97f0-ca1513ea053c"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Electrical Power Generation, Transmission, & Distribution",
+      "data_json": [
+        {
+          "author": "Electrical & Electronics Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 961,
+                  "files": [
+                    "65473d57-4d33-44bd-9190-2ec383e37b2e"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Electromagnetic Field Theory",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2401,
+                  "files": [
+                    "ff7a7587-56c5-44ee-99c6-2939b8858a4d"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1312,
+                  "files": [
+                    "766c0078-c89d-4137-968c-d4949ca5df26"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-06",
+              "items": [
+                {
+                  "itemNum": 1311,
+                  "files": [
+                    "eb38cf34-892c-4b7d-aa89-e12320c3c120"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 958,
+                  "files": [
+                    "bce12444-13c1-42ba-a052-585e6ed07796"
+                  ]
+                },
+                {
+                  "itemNum": 898,
+                  "files": [
+                    "e79de806-0e3f-47dc-8051-47cb29ab7874"
+                  ]
+                },
+                {
+                  "itemNum": 760,
+                  "files": [
+                    "1ea0de5a-52be-4c9f-b882-ef44ca647eb4"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1641,
+                  "files": [
+                    "0c3c1132-e02e-4d61-8031-7215fbd09b81"
+                  ]
+                },
+                {
+                  "itemNum": 1502,
+                  "files": [
+                    "484691fd-afff-4c72-9482-9c8ece0d898c"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-08",
+              "items": [
+                {
+                  "itemNum": 369,
+                  "files": [
+                    "adb5e0b3-acb0-4b40-9422-0c8c5cbbc656"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Electronic Instrumentation",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2023-03",
+              "items": [
+                {
+                  "itemNum": 829,
+                  "files": [
+                    "367c36c8-eb14-4ab0-bdc1-87ff6cc2d4d5"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-04",
+              "items": [
+                {
+                  "itemNum": 628,
+                  "files": [
+                    "2aa438c1-372f-4eca-8c6e-94dc376d2cbb"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 259,
+                  "files": [
+                    "c56b8370-8181-4bd9-90dc-ba70dbbc06a2"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Electronics Instrumentation",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2110,
+                  "files": [
+                    "77b1c196-8c2f-4251-945f-b169462ef35e"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills (EES) - III",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1825,
+                  "files": [
+                    "94c204ae-2ba1-4c6d-a832-97669b1cdef6"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills - III",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2318,
+                  "files": [
+                    "9916db1c-de66-4c0d-b1b5-52d38a21cfc0"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills - IV",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1467,
+                  "files": [
+                    "d287f784-d039-4d1a-ba81-3b5efbc8ea8b"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 903,
+                  "files": [
+                    "a7862238-a4e8-453d-b8cc-85f28134005b"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Engineering Mathematics - IV",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2022-03",
+              "items": [
+                {
+                  "itemNum": 1173,
+                  "files": [
+                    "61a9b443-92ff-43fc-a74c-1bbcc4a75833"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Innovation & Design Thinking",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2050,
+                  "files": [
+                    "9fa853b5-1cfa-4e99-9b24-c57499dacf43"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2188,
+                  "files": [
+                    "4531b74d-c147-4f81-94f7-f415d2958725"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Linear Integrated Circuits",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2574,
+                  "files": [
+                    "447517a3-2d4f-46bc-95ac-59b0d6ed1f91"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2005,
+                  "files": [
+                    "4fe4cfdd-e33a-48f3-9355-894107918fcd"
+                  ]
+                },
+                {
+                  "itemNum": 1859,
+                  "files": [
+                    "3cfad0dd-b37a-416b-b7d9-33d38c4714d2"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2290,
+                  "files": [
+                    "f7f60b3e-e206-4b11-a174-c73ef8f6f4cd"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1014,
+                  "files": [
+                    "a2763e94-670c-45e1-9756-8a19c74103d2"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mathematical & Numerical Technique",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1524,
+                  "files": [
+                    "d90a0b3a-4fb6-4408-9e86-5b7e1ae55ff1"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Microcontroller",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-06",
+              "items": [
+                {
+                  "itemNum": 1264,
+                  "files": [
+                    "d37fbcd3-b9df-46e7-b356-08e62273cde8"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 960,
+                  "files": [
+                    "c054fccc-30eb-48d7-873d-864e25270022"
+                  ]
+                },
+                {
+                  "itemNum": 900,
+                  "files": [
+                    "84ff5ce0-82e9-4898-bd53-530a68cc6e7a"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1501,
+                  "files": [
+                    "c0118b44-8a8c-4d31-829f-b7ed198f8325"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-06",
+              "items": [
+                {
+                  "itemNum": 1642,
+                  "files": [
+                    "b8380998-6b30-45bc-b761-4235c639488f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-08",
+              "items": [
+                {
+                  "itemNum": 368,
+                  "files": [
+                    "daa4315f-d05e-4d22-99e7-9e302de21486"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Network Analysis & Synthesis",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2111,
+                  "files": [
+                    "59fe3095-699c-4505-9fda-e03fa595dc03"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-04",
+              "items": [
+                {
+                  "itemNum": 629,
+                  "files": [
+                    "aabc5fc6-a6b8-4e4e-bbcc-58c69e31138d"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 260,
+                  "files": [
+                    "733e3804-9cdf-453b-adfe-c602b2a130b7"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Network Theory & Analysis",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2686,
+                  "files": [
+                    "8358c550-1169-4013-b95c-4687c8f802fc"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "nformation Theory Coding & Cryptography",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 264,
+                  "files": [
+                    "99853b36-019c-4959-8c6f-585648b0f552"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Signals & Systems",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2689,
+                  "files": [
+                    "f3220901-44d7-42db-9dec-e45489c83d27"
+                  ]
+                },
+                {
+                  "itemNum": 2577,
+                  "files": [
+                    "b323ba0f-f2e6-4e4a-a60f-4f192d5a2c2d"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2002,
+                  "files": [
+                    "4f7dcf18-98c1-4aa8-b4da-8aff84ceee04"
+                  ]
+                },
+                {
+                  "itemNum": 1856,
+                  "files": [
+                    "43fc9d31-255c-42cb-beb9-46f39c592b98"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2293,
+                  "files": [
+                    "0de45f55-6857-4572-999b-a5c263edf5d1"
+                  ]
+                },
+                {
+                  "itemNum": 2225,
+                  "files": [
+                    "12dcaea3-96ff-49fa-8fe7-0f6e86bc4b04"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2112,
+                  "files": [
+                    "be5c0c1b-9538-4226-971d-e52343162985"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1017,
+                  "files": [
+                    "9c05f64b-c556-4318-ac06-522ce22cddf4"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-03",
+              "items": [
+                {
+                  "itemNum": 831,
+                  "files": [
+                    "e70cf78b-bd54-42f7-a4f5-fe812a50f946"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-04",
+              "items": [
+                {
+                  "itemNum": 630,
+                  "files": [
+                    "75f02516-4fb8-4854-bee3-e099c6938b1a"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 261,
+                  "files": [
+                    "b1b13a25-64ea-4fee-b172-4364edc02dda"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Transform & Numerical Analysis",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1944,
+                  "files": [
+                    "a11786c0-6602-4946-97c0-031178f659ce"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Transforms & Series",
+      "data_json": [
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1797,
+                  "files": [
+                    "3fb0d8bd-bddd-4baa-99c8-3d04b2438d45"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

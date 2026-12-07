@@ -1,0 +1,3785 @@
+{
+  "parent_id": 1,
+  "collection_name": "First Year",
+  "items": [
+    {
+      "title": "Accounting for Managers",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2346,
+                  "files": [
+                    "94456c26-e787-4941-9595-058a39b606e0"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Master of Business Administration",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2720,
+                  "files": [
+                    "c7b75a44-12aa-48b5-875f-78ec9932b77c"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Advanced Design of RC Structural Elements",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2368,
+                  "files": [
+                    "e6732b1f-a2e8-4a6e-9070-8832f2c855c3"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Advanced Design of Steel Structures",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-10",
+              "items": [
+                {
+                  "itemNum": 2371,
+                  "files": [
+                    "134fc539-8bb6-45c5-ad59-92a055535270"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Applied Chemistry",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2669,
+                  "files": [
+                    "7212bc6f-5d6d-4c26-9f72-4aa450d39867"
+                  ]
+                },
+                {
+                  "itemNum": 2539,
+                  "files": [
+                    "eceb7827-6f3e-4b2d-bf38-38215f1efbf4"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1550,
+                  "files": [
+                    "027ce54d-1569-418f-a022-3ee88f1e6105"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-02",
+              "items": [
+                {
+                  "itemNum": 1882,
+                  "files": [
+                    "6b414d62-743a-4aec-ad63-95bcc75fef0c"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2281,
+                  "files": [
+                    "1248dc73-9523-45b6-9bb6-d55a0d856da3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1442,
+                  "files": [
+                    "d412f536-984c-484a-8c9f-b5b45f320d4f"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Applied Physics",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2749,
+                  "files": [
+                    "2fc9dd0d-b03f-4a88-9c45-f9d0757c0c25"
+                  ]
+                },
+                {
+                  "itemNum": 2647,
+                  "files": [
+                    "206bf182-a1c8-400f-8691-3cf45a67ea1d"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1608,
+                  "files": [
+                    "e6dbe34d-3933-47a4-b219-515fe8b7efa7"
+                  ]
+                },
+                {
+                  "itemNum": 1606,
+                  "files": [
+                    "96f9fff3-93fd-459b-b15a-68550578e7ec"
+                  ]
+                },
+                {
+                  "itemNum": 1605,
+                  "files": [
+                    "68a33408-d6e0-485f-a39a-3812d9fc59fb"
+                  ]
+                },
+                {
+                  "itemNum": 1540,
+                  "files": [
+                    "214f6124-ab6d-422d-bd19-2e53b5c3f077"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-05",
+              "items": [
+                {
+                  "itemNum": 1607,
+                  "files": [
+                    "f701bdba-0574-49c6-9f5b-5b2e6cc42421"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-04",
+              "items": [
+                {
+                  "itemNum": 1754,
+                  "files": [
+                    "cb93dbf9-5e2e-4abc-92c5-37613ec4cf57"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2024-05",
+              "items": [
+                {
+                  "itemNum": 1432,
+                  "files": [
+                    "2437fa5d-1787-4e24-86b7-74526ed03516"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1449,
+                  "files": [
+                    "cd814185-3f24-4f7c-b579-e8b4e49825e6"
+                  ]
+                },
+                {
+                  "itemNum": 1431,
+                  "files": [
+                    "de6c46ef-74c4-48c9-88fe-7ba00832de38"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Aptitude & Reasoning Development - Intermediate (ARDI)",
+      "data_json": [
+        {
+          "author": "Placement",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 76,
+                  "files": [
+                    "7de62df3-22cd-45ac-b15d-29ac0981de15"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Balake Kannada",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2328,
+                  "files": [
+                    "1270b0fb-6bcf-4819-b547-def601b7fd79"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-02",
+              "items": [
+                {
+                  "itemNum": 2327,
+                  "files": [
+                    "425dc0bc-21c9-41e3-96f9-9892c752a8b8"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Balake Kannada (§¼ÀPÉ PÀ£ÀßqÀ)",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1599,
+                  "files": [
+                    "cc921c8d-c33d-40ae-972e-701171441ce2"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Basic Electrical Engineering",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2404,
+                  "files": [
+                    "095b72db-5327-4d74-bceb-76eef367e7f8"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1991,
+                  "files": [
+                    "6a25cd4d-c6a5-41ac-aba0-f8b0665705b2"
+                  ]
+                },
+                {
+                  "itemNum": 1663,
+                  "files": [
+                    "ae6b297f-e14d-4dae-86ed-458dacd74232"
+                  ]
+                },
+                {
+                  "itemNum": 1654,
+                  "files": [
+                    "a0f7a272-2c48-4ee8-b84b-b2f8260e5dc9"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2129,
+                  "files": [
+                    "d7dfd734-c671-46b8-8ffe-254dca8e3a3e"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2232,
+                  "files": [
+                    "119e622e-2fbb-41d1-97c8-3c8452564ed8"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2130,
+                  "files": [
+                    "c5d88832-a981-4ade-a6d3-30404bd508cd"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year",
+          "groups": [
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 228,
+                  "files": [
+                    "500e77d2-38f1-4646-a94c-ec1f86041593"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1643,
+                  "files": [
+                    "281bd138-f9fc-4134-92d9-452ace146b2e"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-10",
+              "items": [
+                {
+                  "itemNum": 1184,
+                  "files": [
+                    "41307f0e-fc31-4978-95bc-334284845d7f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1158,
+                  "files": [
+                    "e2516455-640d-4511-9124-99153fd159e4"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Basic Electronic Devices & Circuits",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2221,
+                  "files": [
+                    "e80d23d5-4908-465e-b7d7-e2f43f9348a7"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2022-10",
+              "items": [
+                {
+                  "itemNum": 1183,
+                  "files": [
+                    "e445f01b-506c-42d0-a309-d580421cac16"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1157,
+                  "files": [
+                    "7e343906-907a-4086-b4e0-d5ab2b8fc339"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "common Branch",
+          "groups": [
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1154,
+                  "files": [
+                    "bf9fefbc-eb6d-4a31-a384-3571d5d70815"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Basic Electronics",
+      "data_json": [
+        {
+          "author": "Civil Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2396,
+                  "files": [
+                    "1610757b-02bb-45b6-9491-dde05f7234f3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1549,
+                  "files": [
+                    "b677cbdc-ba81-46eb-a271-279c6bee483e"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Electronics & Communication Engineering",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1499,
+                  "files": [
+                    "2bbdd3c3-76b3-45cd-b23e-a866aef407c6"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 256,
+                  "files": [
+                    "3e2bf99c-d52f-40f0-966f-c164c025d909"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Basic Electronics Devices & Circuits",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2006,
+                  "files": [
+                    "b6f44484-4a34-4f96-b121-e0a29f390aac"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Business Communication",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2352,
+                  "files": [
+                    "c7921673-9bbc-46f5-bcdf-f43db859cf4e"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2351,
+                  "files": [
+                    "8f808032-c076-4e91-96e5-d18b0a7076f3"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Business Statistics",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2350,
+                  "files": [
+                    "870cac41-88f2-4b2e-a7e1-fd7d9be1bccc"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "C & Basic of Python Programming",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1618,
+                  "files": [
+                    "3e6ce2a2-a1e2-49bb-ac24-b6bf45212b81"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "C & Basics of Python Programming",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2021-08",
+              "items": [
+                {
+                  "itemNum": 355,
+                  "files": [
+                    "d15da01f-cf79-484e-95f2-e75118c8e76f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 230,
+                  "files": [
+                    "2634e4df-a24b-454b-886c-590783e6e2c7"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2023-10",
+              "items": [
+                {
+                  "itemNum": 1440,
+                  "files": [
+                    "17338045-5d5d-40f1-8e32-707ffc1e775a"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1443,
+                  "files": [
+                    "55605a20-7f57-404f-9553-2fae474d627c"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2376,
+                  "files": [
+                    "5eb15909-d658-4cbd-b084-3ed4272e5c0f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2066,
+                  "files": [
+                    "5f44285e-8df6-4fb3-b131-2376ec8143df"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Calculus, Differential Equations & Linear Algebra",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2713,
+                  "files": [
+                    "2d9529ba-3fea-40a2-a36a-67b575eb434c"
+                  ]
+                },
+                {
+                  "itemNum": 2628,
+                  "files": [
+                    "3dc6bf0a-35ee-4253-b246-5484dce7c0da"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Calculus, Ordinary Differential Equations & Linear Algebra",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1793,
+                  "files": [
+                    "4dca6642-7ca0-436d-8d05-118b5e7cc32f"
+                  ]
+                },
+                {
+                  "itemNum": 1792,
+                  "files": [
+                    "b9c665b9-ef14-4327-b8bf-74788f391650"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2334,
+                  "files": [
+                    "8c291e8e-fe82-4aa3-80f8-709c93ce6709"
+                  ]
+                },
+                {
+                  "itemNum": 2333,
+                  "files": [
+                    "e4a9e72c-899d-4709-869e-9ae7b5a43aad"
+                  ]
+                },
+                {
+                  "itemNum": 2332,
+                  "files": [
+                    "ed6e4771-5aa9-4781-9c15-ded3d2921daf"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Communicative English - I",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2695,
+                  "files": [
+                    "229353ea-912b-4329-ac09-14077cd0a965"
+                  ]
+                },
+                {
+                  "itemNum": 2602,
+                  "files": [
+                    "94a407c0-e473-4b7e-9647-2c4552a920de"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2298,
+                  "files": [
+                    "a619f1d6-d195-44a7-8b5d-d6d178075f11"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Communicative English - II",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1552,
+                  "files": [
+                    "4e7b99ef-f7c3-47ea-bc1f-bf18a530da6f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2299,
+                  "files": [
+                    "0fec191f-c96c-4999-9335-5721897e53ad"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1700,
+                  "files": [
+                    "0a75cc40-044b-4555-8b62-e78e7b4478bf"
+                  ]
+                },
+                {
+                  "itemNum": 1699,
+                  "files": [
+                    "66a4e7c9-41fe-4720-84c4-73d26a371b29"
+                  ]
+                },
+                {
+                  "itemNum": 1698,
+                  "files": [
+                    "e4bb67a4-01f9-47ab-ab91-7a492c563716"
+                  ]
+                },
+                {
+                  "itemNum": 1697,
+                  "files": [
+                    "b4350d9d-4598-4336-a558-cf585cda7ab2"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Complex Analysis, Statistics Probability & Numerical Techniques",
+      "data_json": [
+        {
+          "author": "Placement",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 207,
+                  "files": [
+                    "1c60fdcc-7919-4670-9024-42d3114f1415"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Comprehensive Communication Development (CCD)",
+      "data_json": [
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1167,
+                  "files": [
+                    "e9ab628e-0c58-4c9d-960d-0eb38652b842"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Computational Structural Machines & FEM",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2366,
+                  "files": [
+                    "7ec739ee-781f-4351-972d-2632ee5c5515"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Computer Concepts & C Programming",
+      "data_json": [
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2023-02",
+              "items": [
+                {
+                  "itemNum": 358,
+                  "files": [
+                    "fa7b1665-edb4-47f2-aa3e-857cf6158f3a"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year",
+          "groups": [
+            {
+              "dateIssued": "2021-04",
+              "items": [
+                {
+                  "itemNum": 156,
+                  "files": [
+                    "69eff40c-059c-4a4f-b505-995427dcbc6c"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Condensed Matter Physics",
+      "data_json": [
+        {
+          "author": "Physics",
+          "groups": [
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 227,
+                  "files": [
+                    "e2361365-768d-4377-b6f7-db4775d6e66c"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Effective Communication Development (ECD)",
+      "data_json": [
+        {
+          "author": "Electrical & Electronics Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2141,
+                  "files": [
+                    "49e2f788-8b99-49fa-b43a-8c31356eab0b"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Electronic Basic",
+      "data_json": [
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1177,
+                  "files": [
+                    "fec00fcd-4b3a-44eb-8e34-ecfebe490694",
+                    "f200e9e7-1ce9-4f24-ab73-47e195913148"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Elements of Electrical Engineering",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1551,
+                  "files": [
+                    "932e9e49-e909-43d1-bc41-9fd9fb5832e3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Electrical & Electronics Engineering",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1423,
+                  "files": [
+                    "e19c941d-c3eb-4834-8f44-a1e93d5740d5"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Elements of Mechanical Engineering",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2485,
+                  "files": [
+                    "815ead55-4de2-409b-883c-0d16dd951288"
+                  ]
+                },
+                {
+                  "itemNum": 2410,
+                  "files": [
+                    "db51dcb1-38de-4179-a398-4ab4b12b4095"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1546,
+                  "files": [
+                    "64bcadc5-8acb-424d-8185-172b51ce0779"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1942,
+                  "files": [
+                    "c8633a97-8ca3-4f74-ad71-c9ece3b7803b"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2305,
+                  "files": [
+                    "ddc96db5-204d-4033-9b43-52c6b3000619"
+                  ]
+                },
+                {
+                  "itemNum": 2261,
+                  "files": [
+                    "b7caf378-2069-49ae-8e26-f71ba63af1d4"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1691,
+                  "files": [
+                    "4eb14434-b927-4488-bf8a-c5c069d4f96a"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-10",
+              "items": [
+                {
+                  "itemNum": 1186,
+                  "files": [
+                    "838eccff-fe27-48bf-828a-970763d40392"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1164,
+                  "files": [
+                    "36c6ba8e-7b90-4f14-a71b-06c24e6f544c"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1426,
+                  "files": [
+                    "a4116ce9-a3a1-4cc5-ae17-99034baff23f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1422,
+                  "files": [
+                    "9be76f08-b5c0-4b3e-8381-361f37a6b070"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Mechanical Engineering",
+          "groups": [
+            {
+              "dateIssued": "2022-07",
+              "items": [
+                {
+                  "itemNum": 1179,
+                  "files": [
+                    "5f628e26-4307-492c-a7b2-7deb355bc414"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 307,
+                  "files": [
+                    "ca90eac2-17dd-48af-84b7-b743047119df"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills (EES) - I",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1980,
+                  "files": [
+                    "bbf52d9f-454b-47e4-8906-b8161eba1009"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-02",
+              "items": [
+                {
+                  "itemNum": 2239,
+                  "files": [
+                    "58174b24-5a84-4269-a852-72cd4824ca25"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills - I",
+      "data_json": [
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1162,
+                  "files": [
+                    "bf5c06d7-c4b6-4690-9b6e-e21f12a0f7ff"
+                  ]
+                },
+                {
+                  "itemNum": 1160,
+                  "files": [
+                    "2ba49c8d-6648-4063-86c4-e1c1540e6af8"
+                  ]
+                },
+                {
+                  "itemNum": 1159,
+                  "files": [
+                    "ebb80873-5644-4f40-8a32-9074c2bfa95a"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills - II",
+      "data_json": [
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2023-09",
+              "items": [
+                {
+                  "itemNum": 1674,
+                  "files": [
+                    "42419197-41d8-48e0-bfd3-1a3376bfbda2"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Employability Enhancement Skills - IV",
+      "data_json": [
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2024-08",
+              "items": [
+                {
+                  "itemNum": 1452,
+                  "files": [
+                    "ceeec04c-7536-47a3-b92a-44029e0cc315"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Engineering Chemistry",
+      "data_json": [
+        {
+          "author": "Chemistry",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1588,
+                  "files": [
+                    "c40dab13-5ff7-467e-8404-c4de51f51be8"
+                  ]
+                },
+                {
+                  "itemNum": 1350,
+                  "files": [
+                    "6216c7e3-7f48-4be9-8e9b-c2facffac25f"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2043,
+                  "files": [
+                    "7398b2b5-c8b2-4c13-8608-927de36d82c4"
+                  ]
+                },
+                {
+                  "itemNum": 1617,
+                  "files": [
+                    "e83cc378-3a75-48c5-9b85-348ffa88a0cd"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2187,
+                  "files": [
+                    "b38a7f0b-0633-4ef8-9ed9-5084e354a711"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 206,
+                  "files": [
+                    "6e6b4f62-13aa-423a-85f6-fcf0d8d2cad7"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1174,
+                  "files": [
+                    "0d9f3f51-ad3a-4295-b5b3-f2f41220b1a4"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 229,
+                  "files": [
+                    "b1af80ad-495c-4bd6-a5a1-a78fcc1bf3a9"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2023-06",
+              "items": [
+                {
+                  "itemNum": 1626,
+                  "files": [
+                    "fd661420-cdf3-41e5-ad21-aaa5fc884534"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-10",
+              "items": [
+                {
+                  "itemNum": 1180,
+                  "files": [
+                    "3da9b0db-6a82-43fa-8a55-44fc6cc6fc11"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Engineering Mathematics - I",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2481,
+                  "files": [
+                    "bafb91da-61fb-41dc-8736-8817e67996d0"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1953,
+                  "files": [
+                    "72b3db97-9711-418c-88e2-1414de5fb94f"
+                  ]
+                },
+                {
+                  "itemNum": 1707,
+                  "files": [
+                    "7ffb25bd-46ce-4de7-a4e6-00265ff58802"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2259,
+                  "files": [
+                    "4f6e3ba1-6425-484e-8188-10889e5f3884"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Engineering Mathematics",
+          "groups": [
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 298,
+                  "files": [
+                    "dcc5657f-1e68-4f99-bf11-64e36e74eb12"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1178,
+                  "files": [
+                    "1a240d4b-10aa-4b98-9206-3b0640eae1cc"
+                  ]
+                },
+                {
+                  "itemNum": 1163,
+                  "files": [
+                    "c083118c-56e1-4f7f-a5a9-1b3cb57c4b3d"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Information Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2154,
+                  "files": [
+                    "de0bbed1-ef9d-4ecf-b5b5-bf4b79c46a4b"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Engineering Mathematics - II",
+      "data_json": [
+        {
+          "author": "Engineering Mathematics",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 82,
+                  "files": [
+                    "1cf9ef60-49e2-442c-95a9-4cb4d1958a53"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-08",
+              "items": [
+                {
+                  "itemNum": 354,
+                  "files": [
+                    "a4013295-c409-472d-8f00-821a642b4bee"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year mathematics",
+          "groups": [
+            {
+              "dateIssued": "2022-10",
+              "items": [
+                {
+                  "itemNum": 1185,
+                  "files": [
+                    "b96fa67b-23a7-4176-96fd-780a9403061a"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Mathematics",
+          "groups": [
+            {
+              "dateIssued": "2022-08",
+              "items": [
+                {
+                  "itemNum": 375,
+                  "files": [
+                    "a7454ece-df4f-450a-a36f-214f04f61880"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "common Branch",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1349,
+                  "files": [
+                    "20be9056-4361-4047-9fd1-a99734bc26ef"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Engineering Mechanics",
+      "data_json": [
+        {
+          "author": "Civil Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2449,
+                  "files": [
+                    "ca6fc91b-ba6d-4f5b-83ee-5ff2efe1516d"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2027,
+                  "files": [
+                    "9a4f50f4-8c91-4216-bd56-69e3a6f7ae5e"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 244,
+                  "files": [
+                    "e727218c-dbef-49aa-be23-79bbdadf7359"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2382,
+                  "files": [
+                    "0fd43721-777d-40ca-9c7c-30e9b8231891"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1597,
+                  "files": [
+                    "5c495462-8e67-4f25-8be9-037febee69f7"
+                  ]
+                },
+                {
+                  "itemNum": 1460,
+                  "files": [
+                    "d18d35e2-31e9-4e3f-85ce-810e3348d0bf"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2304,
+                  "files": [
+                    "4f1545a8-a49e-4e6e-a40e-a9d125fbf1a7"
+                  ]
+                },
+                {
+                  "itemNum": 2208,
+                  "files": [
+                    "f4e66b63-5f5a-4523-b757-f107a067cfea"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-01",
+              "items": [
+                {
+                  "itemNum": 2087,
+                  "files": [
+                    "851b1696-3910-4240-9cf5-36793d15752f"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year",
+          "groups": [
+            {
+              "dateIssued": "2021-04",
+              "items": [
+                {
+                  "itemNum": 161,
+                  "files": [
+                    "c378c4f9-085d-451a-b85d-4bad325d5505"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1470,
+                  "files": [
+                    "a4dde977-0682-4b89-a50f-1a262a2ada45"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-10",
+              "items": [
+                {
+                  "itemNum": 1182,
+                  "files": [
+                    "5714a571-383a-4201-94f0-984780242dc2"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-07",
+              "items": [
+                {
+                  "itemNum": 1175,
+                  "files": [
+                    "506d58fb-b0a0-4bc7-8b60-bd4c69017f97"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1176,
+                  "files": [
+                    "b2c73bbe-f78d-4ee4-86ce-3f67a2c4ec0d"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Mechanical Engineering",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1635,
+                  "files": [
+                    "2c3f5ab5-c24f-4a15-af78-0105d79625a9"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "common Branch",
+          "groups": [
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1156,
+                  "files": [
+                    "1332d70c-ae5e-45f9-993d-5557d819e7db",
+                    "35b81c2f-fd0d-46bf-a09a-cd75fa193a66"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Engineering Physics",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2498,
+                  "files": [
+                    "e8ee747e-6966-4104-a42a-dd6b68aee847"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1921,
+                  "files": [
+                    "d80afccb-107c-4ad8-a080-31bbefb10ad6"
+                  ]
+                },
+                {
+                  "itemNum": 1729,
+                  "files": [
+                    "612bd5a2-599c-4c52-8488-5077cafb479e"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Engineering Physics",
+          "groups": [
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1078,
+                  "files": [
+                    "fe144289-c921-460b-bdb2-5c001510c5d3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year",
+          "groups": [
+            {
+              "dateIssued": "2021-04",
+              "items": [
+                {
+                  "itemNum": 171,
+                  "files": [
+                    "f1a4fd9f-8495-4ccf-b2eb-7ecf530a8561"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1165,
+                  "files": [
+                    "0e9ce452-a3d4-4ae5-b952-22b5f6e19734"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Mechanical Engineering",
+          "groups": [
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2276,
+                  "files": [
+                    "cd94f513-ea80-4c33-bd17-3cd4f9ab00e8"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Physics",
+          "groups": [
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 326,
+                  "files": [
+                    "ed766c13-b2ef-4371-b250-a09aebce96a3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "placement",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2429,
+                  "files": [
+                    "288c94f6-5b6b-44ce-8dcb-49df9b635d93"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Engineering Physics (Common to all Branches)",
+      "data_json": [
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2022-10",
+              "items": [
+                {
+                  "itemNum": 1187,
+                  "files": [
+                    "e3b59875-56fd-4153-a5b5-0ff7aa1510e1"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Graph Theory, Number Theory & Analysis",
+      "data_json": [
+        {
+          "author": "Engineering Mathematics",
+          "groups": [
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 219,
+                  "files": [
+                    "bd463033-9be1-4f3f-91e1-b511ddee552b"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "HEALTH & WELLNESS - P21AEC101A",
+      "data_json": [
+        {
+          "author": "Placement",
+          "groups": [
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1166,
+                  "files": [
+                    "3793ace0-5483-4ac4-ad4e-9a2a54729e7c",
+                    "34bf62ec-d291-4641-b9dc-3a26a2344803"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Indian Constitution",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1598,
+                  "files": [
+                    "2536347b-51bb-46b6-bfe3-993c5bd42bfa"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-02",
+              "items": [
+                {
+                  "itemNum": 1821,
+                  "files": [
+                    "8d1083cb-854a-420a-9e8c-a5538cfbf492"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-07",
+              "items": [
+                {
+                  "itemNum": 2321,
+                  "files": [
+                    "d68ed1d4-c5ae-42d3-8f12-f521ec305ff8"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-02",
+              "items": [
+                {
+                  "itemNum": 2320,
+                  "files": [
+                    "2ab555ea-52c6-403a-b234-f7d01bac5a1d"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Industrial Chemistry",
+      "data_json": [
+        {
+          "author": "First Year",
+          "groups": [
+            {
+              "dateIssued": "2021-07",
+              "items": [
+                {
+                  "itemNum": 65,
+                  "files": [
+                    "343a09f4-20ec-4360-afac-d4fe7abd72e4"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Innovation & Design Thinking",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1547,
+                  "files": [
+                    "bb3e8016-4c59-4b2a-9316-8a66e418f50a"
+                  ]
+                },
+                {
+                  "itemNum": 1482,
+                  "files": [
+                    "9b459d5c-d060-4688-9b4d-7ce2b7c0e762"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-02",
+              "items": [
+                {
+                  "itemNum": 1820,
+                  "files": [
+                    "8e1d5af9-579b-4cb2-9bec-21c0a1ce5b82"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-07",
+              "items": [
+                {
+                  "itemNum": 2322,
+                  "files": [
+                    "b0191239-70fa-462e-982d-a3ea6b01f704"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-02",
+              "items": [
+                {
+                  "itemNum": 2063,
+                  "files": [
+                    "74790031-041a-44e5-a53f-1dfd7814bada"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Integral Calculus, Partial Differential Equations & Numerical Methods",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1604,
+                  "files": [
+                    "021ba81c-faac-43b1-babe-94a12aa91da4"
+                  ]
+                },
+                {
+                  "itemNum": 1603,
+                  "files": [
+                    "2580e6c3-0656-4804-a7b7-55c07599cecf"
+                  ]
+                },
+                {
+                  "itemNum": 1602,
+                  "files": [
+                    "1a6d6609-340c-4bf6-8cf7-4ef1c44609bf"
+                  ]
+                },
+                {
+                  "itemNum": 1601,
+                  "files": [
+                    "c57cc936-ae54-49b0-9ec9-6a134bc7169b"
+                  ]
+                },
+                {
+                  "itemNum": 1548,
+                  "files": [
+                    "d76d943e-9d13-4075-89c6-3b0a5d658e07"
+                  ]
+                },
+                {
+                  "itemNum": 1533,
+                  "files": [
+                    "8a476030-bc53-427a-9011-cb50556c316c"
+                  ]
+                },
+                {
+                  "itemNum": 1532,
+                  "files": [
+                    "410f2602-901c-4b61-b3cf-32efac24d141"
+                  ]
+                },
+                {
+                  "itemNum": 1531,
+                  "files": [
+                    "5a443fa0-a2ff-4c70-92ed-038e8dd03d79"
+                  ]
+                },
+                {
+                  "itemNum": 1530,
+                  "files": [
+                    "b97f33c2-db1b-44d5-a01e-992b8e3cbb6f"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2335,
+                  "files": [
+                    "5feb1707-d4a9-44eb-ade7-ab2e12f989b6"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Introduction to C Programming",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2698,
+                  "files": [
+                    "69e6952b-d48d-420c-9008-80832b569893"
+                  ]
+                },
+                {
+                  "itemNum": 2604,
+                  "files": [
+                    "50dfb592-107d-4861-ae43-44ac77927ae7"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1458,
+                  "files": [
+                    "55d8fc57-0b36-453a-8126-8dd272ac6d5a"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1837,
+                  "files": [
+                    "abdb9893-603d-4639-a581-9f835f611b4d"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2302,
+                  "files": [
+                    "136b6445-a65a-4b5c-a462-8aaf9af7f957"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1451,
+                  "files": [
+                    "5921994d-abf3-42a9-9f33-125670ed9922"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1425,
+                  "files": [
+                    "670f5bca-9bf1-437d-8d77-7154964bc828"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Introduction to C++ Programming",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1613,
+                  "files": [
+                    "c3cf41eb-75d5-4048-b932-9a1c6af0af22"
+                  ]
+                },
+                {
+                  "itemNum": 1611,
+                  "files": [
+                    "08d8cb3b-9e0d-40aa-af44-0477b3232039"
+                  ]
+                },
+                {
+                  "itemNum": 1543,
+                  "files": [
+                    "13415730-0bdd-426f-8ee0-1c85f2d18d9d"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Introduction to Cyber Security",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2703,
+                  "files": [
+                    "d2c83dee-fb3d-485d-9886-38b4d0970b9b"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-02",
+              "items": [
+                {
+                  "itemNum": 1832,
+                  "files": [
+                    "dc097cee-080d-450a-820a-7e6055e1e04a"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-02",
+              "items": [
+                {
+                  "itemNum": 2309,
+                  "files": [
+                    "464ac88c-7abd-471b-b794-884dcf2595ec"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Introduction to Electrical Engineering",
+      "data_json": [
+        {
+          "author": "Artificial intelligence & Machine Learning",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1701,
+                  "files": [
+                    "6611f694-08d5-40f8-a325-deb564a2cb56"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2696,
+                  "files": [
+                    "09fedbdd-5321-4b79-9ea3-c316dcc17a52"
+                  ]
+                },
+                {
+                  "itemNum": 2603,
+                  "files": [
+                    "fa09c367-0cf8-4c2a-ac8c-92f3b24f3573"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1553,
+                  "files": [
+                    "c8ca4d9c-3f16-45f3-b613-1c6362ff610d"
+                  ]
+                },
+                {
+                  "itemNum": 1459,
+                  "files": [
+                    "948fcb35-2f24-408d-acfd-e743f64e3498"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1839,
+                  "files": [
+                    "f5265a97-7ab8-4dda-9e1b-0fdfdce9e0fe"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2300,
+                  "files": [
+                    "72d85292-113d-4a2a-8b58-15d455dc45fd"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1702,
+                  "files": [
+                    "f2c6db0b-e495-422c-8177-cf949e244b1a"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1445,
+                  "files": [
+                    "af15ebdf-ab7d-47ae-ac39-d756a8f73df6"
+                  ]
+                },
+                {
+                  "itemNum": 1437,
+                  "files": [
+                    "8e48e311-8651-4d88-b983-95c372315f33"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Information Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1703,
+                  "files": [
+                    "6e2b266d-966d-4d4c-8401-3cdbe9f8459d"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Introduction to Electronics Engineering",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2697,
+                  "files": [
+                    "f9344c4a-61cd-409f-9dff-d9ae709ec4ef"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1596,
+                  "files": [
+                    "6acfc000-2e6d-419b-8a6c-e50a6aec8ff1"
+                  ]
+                },
+                {
+                  "itemNum": 1457,
+                  "files": [
+                    "50e88c7f-dae0-484c-aa22-f4027ed5f0df"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 1838,
+                  "files": [
+                    "87671b8f-277b-40a7-b073-928653450df9"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2303,
+                  "files": [
+                    "45f5d8bb-29d8-423b-ab36-45644268ff8b"
+                  ]
+                },
+                {
+                  "itemNum": 2301,
+                  "files": [
+                    "ce130e84-d1db-4f57-9171-8c51bddc5b36"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Computer Science & Engineering",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1761,
+                  "files": [
+                    "5b41f6de-8ec7-4f86-8df6-a1b5a88b0bee"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1417,
+                  "files": [
+                    "1ea78b57-4a12-4bb3-8aef-3f06ef09954e"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1435,
+                  "files": [
+                    "058eedde-ab97-48a5-97d2-4b9cd161220e"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Mechanical Engineering",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1762,
+                  "files": [
+                    "27b3da84-aa3a-473f-ab7e-51631bdc2625"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Introduction to Internet of Things",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2701,
+                  "files": [
+                    "f3eac16f-d798-4c9c-9e53-8d999d7945c9"
+                  ]
+                },
+                {
+                  "itemNum": 2607,
+                  "files": [
+                    "6d086139-b793-4593-b5f9-5afb64a5ca73"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-02",
+              "items": [
+                {
+                  "itemNum": 1834,
+                  "files": [
+                    "13391a7b-925c-49be-980b-af2131122e7d"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Introduction to Internet of Things (IOT)",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2307,
+                  "files": [
+                    "b2dbd555-8a97-4612-a7c4-366c151e7a36"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1418,
+                  "files": [
+                    "9574cb8a-0f44-4324-88ab-fa079384a5f5"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1448,
+                  "files": [
+                    "eace3995-77a8-413a-857e-763f456e4c7f"
+                  ]
+                },
+                {
+                  "itemNum": 1434,
+                  "files": [
+                    "ac035585-7552-4149-9262-744efc870f49"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Introduction to Python Programming",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1610,
+                  "files": [
+                    "6f6614fb-23e0-4f31-aec0-64ed15c3c6c2"
+                  ]
+                },
+                {
+                  "itemNum": 1542,
+                  "files": [
+                    "acb85544-d8b5-4ade-943f-cee999a9d02c"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Introduction to Web Programming",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1609,
+                  "files": [
+                    "4bee73bd-6303-4e99-92e1-21ff9782fb6d"
+                  ]
+                },
+                {
+                  "itemNum": 1541,
+                  "files": [
+                    "6eb24ef1-f19a-40bf-a8b7-af4edc9eae57"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Linear Algebra & Analysis",
+      "data_json": [
+        {
+          "author": "Engineering Mathematics",
+          "groups": [
+            {
+              "dateIssued": "2021-07",
+              "items": [
+                {
+                  "itemNum": 104,
+                  "files": [
+                    "9fdb7fdc-d97f-4f89-96d8-0764f87df56f"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "Maths",
+          "groups": [
+            {
+              "dateIssued": "2023-06",
+              "items": [
+                {
+                  "itemNum": 1564,
+                  "files": [
+                    "b49dc991-3465-45d0-9fc9-6998f2a4f859"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Low Power VLSI Design",
+      "data_json": [
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2024-10",
+              "items": [
+                {
+                  "itemNum": 1430,
+                  "files": [
+                    "12fbc10b-9b98-4a62-bcc5-53c3d35e8a05"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Management Fundamentals & Organizational Behavior",
+      "data_json": [
+        {
+          "author": "Master of Business Administration",
+          "groups": [
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2348,
+                  "files": [
+                    "878e6ac3-183b-48f6-934a-b0c1c9b74277"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "mart Materials & Systems",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-02",
+              "items": [
+                {
+                  "itemNum": 2308,
+                  "files": [
+                    "0a01797f-647b-4308-b002-a67bd7227f16"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mathematical Foundation for Computer Applications",
+      "data_json": [
+        {
+          "author": "Master of Computer Applications",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2353,
+                  "files": [
+                    "ea2f26db-4b10-4a44-9c9b-6afec40fc640"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mechanics of Deformable Bodies",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2373,
+                  "files": [
+                    "44fd7db7-4cc2-4804-9064-8b4a373c3a1a"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "mployability Enhancement Skills - I",
+      "data_json": [
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1161,
+                  "files": [
+                    "c16d6bea-daf6-42b6-984b-804d6877881e"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Object Oriented Programming with Java",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2354,
+                  "files": [
+                    "707eb9af-113f-4c3f-978d-3e75d4ba4ce7"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Operating System",
+      "data_json": [
+        {
+          "author": "Master of Computer Applications",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2356,
+                  "files": [
+                    "87f36b9f-f7f0-41a3-bcfd-720dac7122a2"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Principles of Programming Using C",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2605,
+                  "files": [
+                    "fea4d823-08ee-41bd-a422-7011e9e6691e"
+                  ]
+                },
+                {
+                  "itemNum": 2699,
+                  "files": [
+                    "994703e7-ccf1-45ca-b378-e846d0e71ea2"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1545,
+                  "files": [
+                    "d276ed34-3a39-488c-ab0e-b16d57d9eb26"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-02",
+              "items": [
+                {
+                  "itemNum": 1836,
+                  "files": [
+                    "74ec2f03-03b0-4035-8a00-479957685620"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1446,
+                  "files": [
+                    "c0717c1b-4768-40b9-92a7-582a9c32f456"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Problem Solving Through C",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2432,
+                  "files": [
+                    "42192c73-d4ca-44f4-8fe0-ee2d94854987"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-01",
+              "items": [
+                {
+                  "itemNum": 2042,
+                  "files": [
+                    "9a481cf5-da4f-4b5a-82d5-c14b84c52391"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2194,
+                  "files": [
+                    "5165a5ca-ddc7-4f4c-b8ef-9c92ebc86a15"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2023-06",
+              "items": [
+                {
+                  "itemNum": 1629,
+                  "files": [
+                    "47fed641-5b39-4480-93f3-e344d85e3574"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2022-10",
+              "items": [
+                {
+                  "itemNum": 1181,
+                  "files": [
+                    "0a62e6af-2814-408d-9e62-aa683c708333"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "common Branch",
+          "groups": [
+            {
+              "dateIssued": "2022-05",
+              "items": [
+                {
+                  "itemNum": 1155,
+                  "files": [
+                    "1ff913ec-afe0-4e26-a65c-79a3f063ae35"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Professional Communication Development (PCD)",
+      "data_json": [
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2023-06",
+              "items": [
+                {
+                  "itemNum": 1554,
+                  "files": [
+                    "d324481f-ae53-469d-85be-c849250d7930"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Renewable Energy Sources",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2700,
+                  "files": [
+                    "5c8b195c-e601-4fff-8d50-e8612b047010"
+                  ]
+                },
+                {
+                  "itemNum": 2606,
+                  "files": [
+                    "2c599a85-15fa-4b91-954f-179977624485"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-02",
+              "items": [
+                {
+                  "itemNum": 1835,
+                  "files": [
+                    "a4ad6a76-5560-4d49-b741-b738c91e0b65"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2306,
+                  "files": [
+                    "76cecb68-024b-4710-a2cb-3079aee7947d"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1450,
+                  "files": [
+                    "26c89220-b89e-4980-b573-31c8ff5e6c88"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Research Methodology & IPR",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-10",
+              "items": [
+                {
+                  "itemNum": 2369,
+                  "files": [
+                    "288b8acc-0d34-4a3e-99be-f92312391239"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "roblem Solving Through C",
+      "data_json": [
+        {
+          "author": "First Year common Branch",
+          "groups": [
+            {
+              "dateIssued": "2023-08",
+              "items": [
+                {
+                  "itemNum": 1594,
+                  "files": [
+                    "54061685-89c5-486c-a6d1-24de0b95164f"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Samskrutika Kannada",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2623,
+                  "files": [
+                    "5604e4d9-c2fe-49b3-b81b-21d42ee26821"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2024-02",
+              "items": [
+                {
+                  "itemNum": 2329,
+                  "files": [
+                    "59a99ca1-fc3b-4d03-887a-ea8d90d6b380"
+                  ]
+                },
+                {
+                  "itemNum": 2064,
+                  "files": [
+                    "36597b5e-f358-457f-a00b-80eaa7256a3c"
+                  ]
+                },
+                {
+                  "itemNum": 2053,
+                  "files": [
+                    "af462b77-46e7-4e01-8f0c-f18275a9f6a8"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Samskrutika Kannada (¸ÁA¸ÀÌøwPÀ PÀ£ÀßqÀ)",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1600,
+                  "files": [
+                    "de32ce76-794d-47a6-9ea6-f99d316381fa"
+                  ]
+                },
+                {
+                  "itemNum": 1488,
+                  "files": [
+                    "c2316479-b7bd-4a98-8aa1-4f189b888265"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Scientific Foundation of Health",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-04",
+              "items": [
+                {
+                  "itemNum": 1753,
+                  "files": [
+                    "c01e70fc-5ea8-4d2a-bd37-3be69bca48d1"
+                  ]
+                },
+                {
+                  "itemNum": 1752,
+                  "files": [
+                    "327e26b6-6d98-44fb-b1ca-a6527d233072"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Scientific Foundations for Health",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1614,
+                  "files": [
+                    "a732752b-02cb-428c-802a-76596d3043f9"
+                  ]
+                },
+                {
+                  "itemNum": 1544,
+                  "files": [
+                    "8bf86c68-c474-405f-87fd-4a518387ea05"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Seismic Resistant Design of Structures",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-10",
+              "items": [
+                {
+                  "itemNum": 2370,
+                  "files": [
+                    "d9601348-40b5-44e4-a182-a394080cbf3e"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Smart Materials & Systems",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2702,
+                  "files": [
+                    "94d6614b-6542-4fd3-809c-cdc822b5bb35"
+                  ]
+                },
+                {
+                  "itemNum": 2608,
+                  "files": [
+                    "e2268989-b772-4772-ada9-bef73778c8d1"
+                  ]
+                }
+              ]
+            },
+            {
+              "dateIssued": "2025-02",
+              "items": [
+                {
+                  "itemNum": 1833,
+                  "files": [
+                    "f6b8d9a0-d260-41bc-ae01-687729163e6c"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "author": "First year",
+          "groups": [
+            {
+              "dateIssued": "2023-05",
+              "items": [
+                {
+                  "itemNum": 1436,
+                  "files": [
+                    "57f37677-240a-4609-b54a-184d49794643"
+                  ]
+                },
+                {
+                  "itemNum": 1428,
+                  "files": [
+                    "09427fef-fee3-440b-a9e5-1925fc3aa40d"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Structural Dynamics Theory & Computation",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-06",
+              "items": [
+                {
+                  "itemNum": 2367,
+                  "files": [
+                    "c05fc60c-adfa-451f-9e18-6090265810a9"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "System Verilog",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2744,
+                  "files": [
+                    "2634aa2f-57d4-4bff-822a-4908e072affb"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Theory of Machine - I",
+      "data_json": [
+        {
+          "author": "Mechanical Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2491,
+                  "files": [
+                    "c81bb055-8e1b-456d-b4ad-d89fd6b34396"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Transform Calculus, Fourier Series & Numerical Techniques",
+      "data_json": [
+        {
+          "author": "Engineering Mathematics",
+          "groups": [
+            {
+              "dateIssued": "2021-02",
+              "items": [
+                {
+                  "itemNum": 299,
+                  "files": [
+                    "d222f034-f072-4e9f-b35c-54e38d020ae5"
+                  ]
+                },
+                {
+                  "itemNum": 217,
+                  "files": [
+                    "79ee7e3a-0b88-4192-8d7c-d7e0a2c0e171"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Universal Human Values & Professional Ethics",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2025-07",
+              "items": [
+                {
+                  "itemNum": 1371,
+                  "files": [
+                    "e9a15dd3-99ba-4862-9906-7c3cc0a81a41"
+                  ]
+                },
+                {
+                  "itemNum": 1370,
+                  "files": [
+                    "8558c4e7-8344-4117-9b2d-1f2c1e1e4c11"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "UNIX Shell Scripting",
+      "data_json": [
+        {
+          "author": "Common to all branches",
+          "groups": [
+            {
+              "dateIssued": "2024-03",
+              "items": [
+                {
+                  "itemNum": 2355,
+                  "files": [
+                    "e51affcb-d396-419c-a9ec-46759c988252"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Urban Transport Planning",
+      "data_json": [
+        {
+          "author": "Civil Engineering",
+          "groups": [
+            {
+              "dateIssued": "2026-01",
+              "items": [
+                {
+                  "itemNum": 2571,
+                  "files": [
+                    "21ed3c4f-648c-4c8b-8539-3160bbffd5f4"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
