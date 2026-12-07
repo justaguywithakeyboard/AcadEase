@@ -4,7 +4,6 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
-  BarChart3,
   BookMarked,
   Bookmark,
   CheckCircle2,
@@ -353,12 +352,6 @@ export function CourseStudio({
     return `${pct}% of tagged questions are ${topLv} (${label}) — ${tip}`;
   }, [data.filtered_stats.bloom_counts]);
 
-  const unitBreakdown = data.unit_breakdown ?? [];
-  const totalUnitQuestions = Math.max(
-    1,
-    unitBreakdown.reduce((acc, u) => acc + u.question_count, 0),
-  );
-  const maxUnitQuestions = Math.max(1, ...unitBreakdown.map((u) => u.question_count));
   const savedList = Object.values(bookmarkedQuestions);
   const filteredBankQuestions = useMemo(() => {
     if (!bankQuestions) return null;
@@ -540,8 +533,8 @@ export function CourseStudio({
         </div>
       </div>
 
-      {/* Analytics Row + Unit Weightage Bar */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+      {/* Analytics Row */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <Card className="bg-white border-slate-200">
           <CardContent className="p-4 space-y-2">
             <div className="text-xs font-medium text-slate-500">
@@ -571,13 +564,18 @@ export function CourseStudio({
 
         <Card className="bg-white border-slate-200">
           <CardContent className="p-4 space-y-2.5">
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-2">
               <span className="text-xs font-medium text-slate-500 flex items-center gap-1">
-                <Target className="size-3.5" /> Bloom&apos;s Taxonomy Filter
+                <Target className="size-3.5" /> Bloom&apos;s Taxonomy &amp; CO Filters
               </span>
-              {bloomFilter && (
+              {(bloomFilter || coFilter) && (
                 <button
-                  onClick={() => applyBloomFilter(null)}
+                  onClick={() => {
+                    setBloomFilter(null);
+                    setCoFilter(null);
+                    if (drillNodeId) void openDrilldown(drillNodeId, null, null, marksType);
+                    if (activeTab === "quick-prep") void loadQuestionBank(selectedUnits, marksType, null, null);
+                  }}
                   className="text-[11px] text-indigo-600 hover:underline"
                 >
                   Reset
@@ -607,108 +605,33 @@ export function CourseStudio({
                 );
               })}
             </div>
-          </CardContent>
-        </Card>
 
-        <Card className="bg-white border-slate-200">
-          <CardContent className="p-4 space-y-2.5">
-            <div className="flex items-center justify-between">
-              <span className="text-xs font-medium text-slate-500 flex items-center gap-1">
-                <BarChart3 className="size-3.5" /> Unit Question Share (%)
-              </span>
-              <div className="flex items-center gap-2">
-                {selectedUnits.length < 5 && (
-                  <button
-                    onClick={() => applyUnits([1, 2, 3, 4, 5], "all")}
-                    className="text-[11px] text-indigo-600 hover:underline font-medium"
-                  >
-                    All Units
-                  </button>
-                )}
-                {coFilter && (
-                  <button
-                    onClick={() => applyCoFilter(null)}
-                    className="text-[11px] text-indigo-600 hover:underline"
-                  >
-                    Reset {coFilter}
-                  </button>
-                )}
-              </div>
-            </div>
-
-            {unitBreakdown.length > 0 && (
-              <div className="grid grid-cols-5 gap-1.5 items-end pt-1">
-                {unitBreakdown.map((u) => {
-                  const barHeight = Math.max(
-                    12,
-                    Math.round((u.question_count / maxUnitQuestions) * 100),
-                  );
-                  const sharePct = Math.round((u.question_count / totalUnitQuestions) * 100);
-                  const active = selectedUnits.includes(u.unit_no);
-                  return (
-                    <button
-                      key={u.unit_no}
-                      onClick={() =>
-                        selectedUnits.length === 1 && selectedUnits[0] === u.unit_no
-                          ? applyUnits([1, 2, 3, 4, 5], "all")
-                          : applyUnits([u.unit_no], "custom")
-                      }
-                      className="flex flex-col items-center gap-1 group"
-                      title={
-                        selectedUnits.length === 1 && selectedUnits[0] === u.unit_no
-                          ? `Unit ${u.unit_no} isolated — click to show all units`
-                          : `Unit ${u.unit_no}: ${u.question_count} questions (${sharePct}% of course)`
-                      }
-                    >
-                      <span className="text-[10px] font-mono text-slate-500">
-                        {sharePct}%
-                      </span>
-                      <div className="w-full h-10 bg-slate-100 rounded-md flex items-end overflow-hidden p-0.5">
-                        <div
-                          style={{ height: `${barHeight}%` }}
-                          className={cn(
-                            "w-full rounded-xs transition-all",
-                            active
-                              ? "bg-indigo-600 group-hover:bg-indigo-700"
-                              : "bg-slate-300 group-hover:bg-slate-400",
-                          )}
-                        />
-                      </div>
-                      <span
+            {Object.keys(data.filtered_stats.co_counts).length > 0 && (
+              <div className="flex flex-wrap items-center gap-1.5 pt-1 border-t border-slate-100">
+                <span className="text-[10px] font-semibold uppercase tracking-wide text-slate-400 mr-0.5">
+                  CO:
+                </span>
+                {Object.entries(data.filtered_stats.co_counts)
+                  .sort(([a], [b]) => a.localeCompare(b))
+                  .map(([co, cnt]) => {
+                    const active = coFilter === co;
+                    return (
+                      <button
+                        key={co}
+                        onClick={() => applyCoFilter(active ? null : co)}
                         className={cn(
-                          "text-[11px] font-semibold",
-                          active ? "text-indigo-700" : "text-slate-400",
+                          "px-1.5 py-0.5 rounded text-[10px] font-mono border transition-all",
+                          active
+                            ? "bg-indigo-600 text-white border-indigo-600"
+                            : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100",
                         )}
                       >
-                        U{u.unit_no}
-                      </span>
-                    </button>
-                  );
-                })}
+                        {co}:{cnt}
+                      </button>
+                    );
+                  })}
               </div>
             )}
-
-            <div className="flex flex-wrap gap-1 pt-0.5">
-              {Object.entries(data.filtered_stats.co_counts)
-                .sort(([a], [b]) => a.localeCompare(b))
-                .map(([co, cnt]) => {
-                  const active = coFilter === co;
-                  return (
-                    <button
-                      key={co}
-                      onClick={() => applyCoFilter(active ? null : co)}
-                      className={cn(
-                        "px-1.5 py-0.5 rounded text-[10px] font-mono border transition-all",
-                        active
-                          ? "bg-indigo-600 text-white border-indigo-600"
-                          : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100",
-                      )}
-                    >
-                      {co}:{cnt}
-                    </button>
-                  );
-                })}
-            </div>
           </CardContent>
         </Card>
       </div>
